@@ -3248,6 +3248,40 @@
     }
   },
   {
+    "id": "openai-openai-csam-image-classifier-2026-11-16",
+    "lab": "openai",
+    "model": "OpenAI CSAM Image Classifier",
+    "date": "2026-11-16",
+    "kind": "model_release",
+    "title": "Strengthening the fight against online child sexual abuse with new tools and support",
+    "source_url": "https://openai.com/index/strengthening-online-child-safety/",
+    "benchmarks_raw": [],
+    "modality": {
+      "classes": [
+        "vision"
+      ],
+      "source": "reported"
+    }
+  },
+  {
+    "id": "openai-openai-csam-image-classifier-2026-11-16",
+    "lab": "openai",
+    "model": "OpenAI CSAM Image Classifier",
+    "date": "2026-11-16",
+    "kind": "system_card",
+    "title": "OpenAI CSAM Image Classifier Model Card",
+    "source_url": "https://deploymentsafety.openai.com/csam-image-classifier",
+    "benchmarks_raw": [
+      "Re-LAION-5B-research"
+    ],
+    "modality": {
+      "classes": [
+        "vision"
+      ],
+      "source": "reported"
+    }
+  },
+  {
     "id": "openai-gpt-6-2-astra-gpt-6-2-sol-2026-11-17",
     "lab": "openai",
     "model": "GPT-6.2 Astra, GPT-6.2 Sol",
@@ -3280,6 +3314,26 @@
     "source_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf",
     "benchmarks_raw": [
       "SEC-Bench Pro"
+    ],
+    "modality": {
+      "classes": [
+        "language"
+      ],
+      "source": "reported"
+    }
+  },
+  {
+    "id": "openai-astra-for-law-6-2-2026-11-17",
+    "lab": "openai",
+    "model": "Astra for Law 6.2",
+    "date": "2026-11-17",
+    "kind": "model_release",
+    "title": "Astra for Law leads in legal intelligence",
+    "source_url": "https://openai.com/index/astra-law-6-2",
+    "benchmarks_raw": [
+      "Harvey LAB-AA",
+      "Vals AI's Legal Research Bench",
+      "Harvey's Legal Agent Benchmark"
     ],
     "modality": {
       "classes": [

@@ -137,3 +137,11 @@
 {"at":"2026-11-19T22:01:28.056Z","raw":"GDPval v2","cats":["agentic","knowledge"],"lab":"OpenAI"}
 {"at":"2026-11-19T22:01:28.056Z","raw":"AA-AnalystAgent","cats":["agentic"],"lab":"OpenAI"}
 {"at":"2026-11-19T22:01:28.056Z","raw":"SecureSWE","cats":["coding","safety"],"lab":"OpenAI"}
+{"at":"2026-11-22T20:34:41.522Z","raw":"Re-LAION-5B-research","cats":["safety","vision"],"lab":"OpenAI"}
+{"at":"2026-11-22T20:34:41.522Z","raw":"Terminal-Bench Science","cats":["science","agentic"],"lab":"Google DeepMind"}
+{"at":"2026-11-22T20:34:41.522Z","raw":"AutoBaxBench","cats":["coding","safety"],"lab":"Google DeepMind"}
+{"at":"2026-11-22T20:34:41.522Z","raw":"WebExploitBench v1.2","cats":["safety","coding"],"lab":"Google DeepMind"}
+{"at":"2026-11-22T20:34:41.522Z","raw":"CWE-bench v2","cats":["coding","safety"],"lab":"Google DeepMind"}
+{"at":"2026-11-22T20:34:41.522Z","raw":"AA Index v5.01","cats":["other"],"lab":"Google DeepMind"}
+{"at":"2026-11-22T20:34:41.522Z","raw":"Vals Index v2.2","cats":["other"],"lab":"Google DeepMind"}
+{"at":"2026-11-22T20:34:41.522Z","raw":"CursorBench 4.1","cats":["coding","agentic"],"lab":"Google DeepMind"}

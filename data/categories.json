@@ -563,6 +563,36 @@
     "secureswe": [
       "coding",
       "safety"
+    ],
+    "relaion5bresearch": [
+      "safety",
+      "vision"
+    ],
+    "terminalbenchscience": [
+      "science",
+      "agentic"
+    ],
+    "autobaxbench": [
+      "coding",
+      "safety"
+    ],
+    "webexploitbench12": [
+      "safety",
+      "coding"
+    ],
+    "cwebench2": [
+      "coding",
+      "safety"
+    ],
+    "aaindex501": [
+      "other"
+    ],
+    "valsindex22": [
+      "other"
+    ],
+    "cursorbench41": [
+      "coding",
+      "agentic"
     ]
   }
 }

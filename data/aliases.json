@@ -246,5 +246,6 @@
   "Harvey LAB": "harveyslegalagentbenchmark",
   "Speech Agent Arena Elo": "speechagentarena",
   "FinWorkBench (Finch)": "finchfinworkbench",
-  "Vals Legal Research Bench": "legalresearchbench"
+  "Vals Legal Research Bench": "legalresearchbench",
+  "MKA": "multimodalknowledgeagentmka"
 }

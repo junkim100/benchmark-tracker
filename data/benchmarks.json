@@ -1449,7 +1449,7 @@
       "zai"
     ],
     "first_seen": "2026-05-28",
-    "last_seen": "2026-11-09",
+    "last_seen": "2026-11-18",
     "labs_by_year": {
       "2026": 8
     },
@@ -1737,7 +1737,7 @@
       "xiaomi"
     ],
     "first_seen": "2026-09-01",
-    "last_seen": "2026-11-12",
+    "last_seen": "2026-11-18",
     "labs_by_year": {
       "2026": 8
     },
@@ -1940,7 +1940,7 @@
       "zai"
     ],
     "first_seen": "2026-06-26",
-    "last_seen": "2026-11-05",
+    "last_seen": "2026-11-18",
     "labs_by_year": {
       "2026": 7
     },
@@ -2386,7 +2386,7 @@
       "zai"
     ],
     "first_seen": "2026-07-24",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-11-18",
     "labs_by_year": {
       "2026": 6
     },
@@ -3852,6 +3852,32 @@
     "recent_share": 2
   },
   {
+    "id": "harveyslegalagentbenchmark",
+    "name": "Harvey's Legal Agent Benchmark",
+    "lab_count": 5,
+    "labs": [
+      "google",
+      "mistral",
+      "openai",
+      "xai",
+      "zai"
+    ],
+    "first_seen": "2026-09-02",
+    "last_seen": "2026-11-17",
+    "labs_by_year": {
+      "2026": 5
+    },
+    "labs_by_quarter": {
+      "2026-Q3": 2,
+      "2026-Q4": 4
+    },
+    "categories": [
+      "agentic"
+    ],
+    "suite": null,
+    "recent_share": 1
+  },
+  {
     "id": "hmmt2026feb",
     "name": "HMMT 2026 Feb",
     "lab_count": 5,
@@ -4899,31 +4925,6 @@
     "recent_share": 0
   },
   {
-    "id": "harveyslegalagentbenchmark",
-    "name": "Harvey's Legal Agent Benchmark",
-    "lab_count": 4,
-    "labs": [
-      "google",
-      "mistral",
-      "xai",
-      "zai"
-    ],
-    "first_seen": "2026-09-02",
-    "last_seen": "2026-10-13",
-    "labs_by_year": {
-      "2026": 4
-    },
-    "labs_by_quarter": {
-      "2026-Q3": 2,
-      "2026-Q4": 3
-    },
-    "categories": [
-      "agentic"
-    ],
-    "suite": null,
-    "recent_share": 1
-  },
-  {
     "id": "healthbench",
     "name": "HealthBench",
     "lab_count": 4,
@@ -5511,7 +5512,7 @@
       "xiaomi"
     ],
     "first_seen": "2026-06-26",
-    "last_seen": "2026-10-28",
+    "last_seen": "2026-11-18",
     "labs_by_year": {
       "2026": 4
     },
@@ -6707,6 +6708,29 @@
     "recent_share": 1
   },
   {
+    "id": "frontiercode20",
+    "name": "FrontierCode 2.0",
+    "lab_count": 3,
+    "labs": [
+      "anthropic",
+      "google",
+      "openai"
+    ],
+    "first_seen": "2026-11-09",
+    "last_seen": "2026-11-18",
+    "labs_by_year": {
+      "2026": 3
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 3
+    },
+    "categories": [
+      "other"
+    ],
+    "suite": "frontiercode",
+    "recent_share": 0
+  },
+  {
     "id": "gdpval",
     "name": "GDPval",
     "lab_count": 3,
@@ -6874,6 +6898,30 @@
     "recent_share": 0
   },
   {
+    "id": "harveylabaa",
+    "name": "Harvey LAB-AA",
+    "lab_count": 3,
+    "labs": [
+      "google",
+      "moonshot",
+      "openai"
+    ],
+    "first_seen": "2026-07-16",
+    "last_seen": "2026-11-17",
+    "labs_by_year": {
+      "2026": 3
+    },
+    "labs_by_quarter": {
+      "2026-Q3": 2,
+      "2026-Q4": 1
+    },
+    "categories": [
+      "other"
+    ],
+    "suite": null,
+    "recent_share": 2
+  },
+  {
     "id": "healthbenchprofessional",
     "name": "HealthBench Professional",
     "lab_count": 3,
@@ -7014,13 +7062,13 @@
       "openai"
     ],
     "first_seen": "2026-07-16",
-    "last_seen": "2026-11-12",
+    "last_seen": "2026-11-18",
     "labs_by_year": {
       "2026": 3
     },
     "labs_by_quarter": {
       "2026-Q3": 2,
-      "2026-Q4": 1
+      "2026-Q4": 2
     },
     "categories": [
       "other"
@@ -8201,15 +8249,16 @@
       "zai"
     ],
     "first_seen": "2025-11-18",
-    "last_seen": "2026-06-09",
+    "last_seen": "2026-11-18",
     "labs_by_year": {
       "2025": 2,
-      "2026": 2
+      "2026": 3
     },
     "labs_by_quarter": {
       "2025-Q4": 2,
       "2026-Q1": 2,
-      "2026-Q2": 2
+      "2026-Q2": 2,
+      "2026-Q4": 1
     },
     "categories": [
       "agentic"
@@ -10316,28 +10365,6 @@
     "recent_share": 1
   },
   {
-    "id": "frontiercode20",
-    "name": "FrontierCode 2.0",
-    "lab_count": 2,
-    "labs": [
-      "anthropic",
-      "openai"
-    ],
-    "first_seen": "2026-11-09",
-    "last_seen": "2026-11-17",
-    "labs_by_year": {
-      "2026": 2
-    },
-    "labs_by_quarter": {
-      "2026-Q4": 2
-    },
-    "categories": [
-      "other"
-    ],
-    "suite": "frontiercode",
-    "recent_share": 0
-  },
-  {
     "id": "frontierfinance",
     "name": "Frontier Finance",
     "lab_count": 2,
@@ -10653,28 +10680,6 @@
     "recent_share": 1
   },
   {
-    "id": "harveylabaa",
-    "name": "Harvey Lab-AA",
-    "lab_count": 2,
-    "labs": [
-      "google",
-      "moonshot"
-    ],
-    "first_seen": "2026-07-16",
-    "last_seen": "2026-08-13",
-    "labs_by_year": {
-      "2026": 2
-    },
-    "labs_by_quarter": {
-      "2026-Q3": 2
-    },
-    "categories": [
-      "other"
-    ],
-    "suite": null,
-    "recent_share": 2
-  },
-  {
     "id": "hlediamond",
     "name": "HLE-Diamond",
     "lab_count": 2,
@@ -10683,7 +10688,7 @@
       "moonshot"
     ],
     "first_seen": "2026-10-24",
-    "last_seen": "2026-11-12",
+    "last_seen": "2026-11-18",
     "labs_by_year": {
       "2026": 2
     },
@@ -13446,7 +13451,7 @@
       "google"
     ],
     "first_seen": "2026-06-09",
-    "last_seen": "2026-10-13",
+    "last_seen": "2026-11-18",
     "labs_by_year": {
       "2026": 2
     },
@@ -14355,7 +14360,7 @@
       "moonshot"
     ],
     "first_seen": "2026-07-27",
-    "last_seen": "2026-10-13",
+    "last_seen": "2026-11-18",
     "labs_by_year": {
       "2026": 2
     },
@@ -15535,6 +15540,27 @@
     "recent_share": 0
   },
   {
+    "id": "agentarenaindex",
+    "name": "Agent Arena Index",
+    "lab_count": 1,
+    "labs": [
+      "google"
+    ],
+    "first_seen": "2026-11-18",
+    "last_seen": "2026-11-18",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "agentic"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
     "id": "agentbehaviorbench",
     "name": "Agent Behavior Bench",
     "lab_count": 1,
@@ -15799,7 +15825,7 @@
       "google"
     ],
     "first_seen": "2026-11-12",
-    "last_seen": "2026-11-12",
+    "last_seen": "2026-11-18",
     "labs_by_year": {
       "2026": 1
     },
@@ -17794,6 +17820,28 @@
     },
     "categories": [
       "other"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
+    "id": "autobaxbench",
+    "name": "AutoBaxBench",
+    "lab_count": 1,
+    "labs": [
+      "google"
+    ],
+    "first_seen": "2026-11-18",
+    "last_seen": "2026-11-18",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "coding",
+      "safety"
     ],
     "suite": null,
     "recent_share": 0
@@ -22599,6 +22647,28 @@
     "recent_share": 0
   },
   {
+    "id": "cwebench2",
+    "name": "CWE-bench v2",
+    "lab_count": 1,
+    "labs": [
+      "google"
+    ],
+    "first_seen": "2026-11-18",
+    "last_seen": "2026-11-18",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "coding",
+      "safety"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
     "id": "cweval",
     "name": "CWEval",
     "lab_count": 1,
@@ -27203,6 +27273,27 @@
     },
     "labs_by_quarter": {
       "2026-Q3": 1,
+      "2026-Q4": 1
+    },
+    "categories": [
+      "other"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
+    "id": "grayswansipibenchmark",
+    "name": "Gray Swan's IPI benchmark",
+    "lab_count": 1,
+    "labs": [
+      "google"
+    ],
+    "first_seen": "2026-11-18",
+    "last_seen": "2026-11-18",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
       "2026-Q4": 1
     },
     "categories": [
@@ -37201,7 +37292,7 @@
   },
   {
     "id": "multimodalknowledgeagentmka",
-    "name": "Multimodal Knowledge Agent (MKA)",
+    "name": "MKA",
     "lab_count": 1,
     "labs": [
       "google"
@@ -45656,7 +45747,7 @@
       "google"
     ],
     "first_seen": "2026-11-12",
-    "last_seen": "2026-11-12",
+    "last_seen": "2026-11-18",
     "labs_by_year": {
       "2026": 1
     },
@@ -46238,6 +46329,27 @@
     "recent_share": 0
   },
   {
+    "id": "taxagentbench",
+    "name": "Tax Agent Bench",
+    "lab_count": 1,
+    "labs": [
+      "google"
+    ],
+    "first_seen": "2026-11-18",
+    "last_seen": "2026-11-18",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "agentic"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
     "id": "tcf",
     "name": "TCF",
     "lab_count": 1,
@@ -46393,7 +46505,7 @@
       "google"
     ],
     "first_seen": "2026-11-12",
-    "last_seen": "2026-11-12",
+    "last_seen": "2026-11-18",
     "labs_by_year": {
       "2026": 1
     },
@@ -46403,6 +46515,28 @@
     "categories": [
       "agentic",
       "coding"
+    ],
+    "suite": "terminal-bench",
+    "recent_share": 0
+  },
+  {
+    "id": "terminalbenchscience",
+    "name": "Terminal-Bench Science",
+    "lab_count": 1,
+    "labs": [
+      "google"
+    ],
+    "first_seen": "2026-11-18",
+    "last_seen": "2026-11-18",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "science",
+      "agentic"
     ],
     "suite": "terminal-bench",
     "recent_share": 0
@@ -48743,6 +48877,28 @@
       "2026-Q2": 1
     },
     "categories": [
+      "coding"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
+    "id": "webexploitbench12",
+    "name": "WebExploitBench v1.2",
+    "lab_count": 1,
+    "labs": [
+      "google"
+    ],
+    "first_seen": "2026-11-18",
+    "last_seen": "2026-11-18",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "safety",
       "coding"
     ],
     "suite": null,

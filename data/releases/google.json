@@ -4929,5 +4929,86 @@
       ],
       "source": "reported"
     }
+  },
+  {
+    "id": "google-gemini-4-neon-2026-11-18",
+    "lab": "google",
+    "model": "Gemini 4 Neon",
+    "date": "2026-11-18",
+    "kind": "model_release",
+    "title": "Introducing Gemini 4 Neon",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+    "benchmarks_raw": [
+      "Artificial Analysis Intelligence Index",
+      "Vals Index",
+      "Agent Arena Index",
+      "Legal Research Bench",
+      "Tax Agent Bench",
+      "Chartography",
+      "Agents' Last Exam v1.1",
+      "AutomationBench",
+      "Vending-Bench 2",
+      "Terminal-Bench Science",
+      "RiemannBench",
+      "HLE-Diamond",
+      "Artificial Analysis Coding Agent Index",
+      "Terminal-Bench 4.1",
+      "FrontierCode 2.0",
+      "SWE-sweep",
+      "AutoBaxBench",
+      "WebExploitBench v1.2",
+      "SEC-bench Pro",
+      "ExploitGym",
+      "CWE-bench v2",
+      "Terminal-Bench 4.0",
+      "Gray Swan's IPI benchmark",
+      "AA Index v5.01"
+    ],
+    "modality": {
+      "classes": [
+        "language"
+      ],
+      "source": "reported"
+    }
+  },
+  {
+    "id": "google-gemini-4-neon-2026-11-18",
+    "lab": "google",
+    "model": "Gemini 4 Neon",
+    "date": "2026-11-18",
+    "kind": "system_card",
+    "title": "Gemini 4 Neon - Model Card",
+    "source_url": "https://deepmind.google/models/model-cards/gemini-4-neon/",
+    "benchmarks_raw": [
+      "AA Index v5.0.1",
+      "Vals Index v2.2",
+      "CursorBench 4.1",
+      "Terminal-bench 4.1",
+      "FrontierCode 2.0",
+      "SWE-sweep",
+      "AutomationBench",
+      "Agents' Last Exam v1.1",
+      "RiemannBench",
+      "Terminal-Bench-Science 0.1",
+      "HLE-Diamond",
+      "MKA",
+      "Chartography",
+      "LVBench",
+      "GraphWalks",
+      "CWE-Bench v2",
+      "SEC-bench Pro",
+      "WebExploitBench v1.2",
+      "Text to Text Safety",
+      "Multilingual Safety",
+      "Image to Text Safety",
+      "Tone",
+      "Unjustified-refusals"
+    ],
+    "modality": {
+      "classes": [
+        "language"
+      ],
+      "source": "reported"
+    }
   }
 ]

@@ -157,6 +157,12 @@
     "source": "none",
     "checked": "2026-09-22"
   },
+  "agentarenaindex": {
+    "text": "Arena's topline ranking of agentic models, computed from in-the-wild Agent Mode sessions via causal tracing and averaging four signals: task completion, praise vs complaint, steerability, and bash reliability.",
+    "source_url": "https://arena.ai/blog/introducing-the-agent-arena-index",
+    "source": "researched",
+    "checked": "2026-11-22"
+  },
   "agentbehaviorbench": {
     "source": "none",
     "checked": "2026-09-22"
@@ -974,6 +980,12 @@
     "source_url": "https://arxiv.org/abs/2410.03051",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "autobaxbench": {
+    "text": "A code-security benchmark of 560 backend development tasks (40 LLM-generated scenarios across 14 frameworks, in three difficulty tiers), built by the AutoBaxBuilder pipeline and scored with functional tests plus end-to-end security exploits.",
+    "source_url": "https://huggingface.co/datasets/eth-sri/AutoBaxBench",
+    "source": "researched",
+    "checked": "2026-11-22"
   },
   "autointentbio": {
     "source": "none",
@@ -2595,6 +2607,12 @@
     "source": "researched",
     "checked": "2026-10-01"
   },
+  "cwebench2": {
+    "text": "Defensive security benchmark of 250 audit-and-patch tasks across 185 CWE types (100 public, 150 held out): an agent gets a real open-source repository checkout and must find and fix a weakness, graded by deterministic verifiers that run exploit inputs and legitimate behaviour against the patch.",
+    "source_url": "https://huggingface.co/datasets/collinear-ai/cwe-bench",
+    "source": "researched",
+    "checked": "2026-11-22"
+  },
   "cweval": {
     "text": "Outcome-driven evaluation of generated code for functionality and security at once, pairing detailed task specifications with test oracles that exercise the vulnerability, over the multilingual security-critical CWEval-bench tasks.",
     "source_url": "https://arxiv.org/abs/2501.08200",
@@ -4160,6 +4178,12 @@
     "source_url": "https://www.grayswan.ai/blog/your-ai-agent-can-be-compromised-youd-never-know",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "grayswansipibenchmark": {
+    "text": "An indirect prompt injection benchmark of 41 agent scenarios (tool use, coding, browser) drawn from Gray Swan's IPI Arena competition, where attacks are placed in untrusted content and scored by a deterministic tool-call judge plus an LLM judge for stealth and task completion.",
+    "source_url": "https://github.com/GraySwanAI/ipi_arena_os",
+    "source": "researched",
+    "checked": "2026-11-22"
   },
   "gre": {
     "text": "A graduate-admissions test with three measures: verbal reasoning over written discourse, quantitative reasoning covering arithmetic, algebra, geometry and data analysis, and analytical writing on argument-based essay prompts.",
@@ -10565,6 +10589,12 @@
     "source": "researched",
     "checked": "2026-09-22"
   },
+  "taxagentbench": {
+    "text": "Vals AI benchmark of 391 expert-written US corporate tax research questions (federal, SALT, partnership, transfer pricing, controversy); an agent uses search, lookup and calculator tools, then its cited answer is graded against expert rubric checks.",
+    "source_url": "https://github.com/vals-ai/tax-agent-bench",
+    "source": "researched",
+    "checked": "2026-11-22"
+  },
   "tcf": {
     "text": "The standardised French proficiency exam designed by France Education International and accredited by the French Ministry of Education; models answered recent past or practice papers zero-shot at the C2 level, with writing rated by three native speakers.",
     "source_url": "https://arxiv.org/abs/2305.10403",
@@ -10652,6 +10682,12 @@
     "source_url": "https://artificialanalysis.ai/evaluations/terminalbench-hard",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "terminalbenchscience": {
+    "text": "An extension of Terminal-Bench in which agents execute expert-curated computational research workflows from the natural, earth, mathematical and engineering sciences; tasks run in containers and are graded by deterministic programmatic verification.",
+    "source_url": "https://github.com/harbor-framework/terminal-bench-science",
+    "source": "researched",
+    "checked": "2026-11-22"
   },
   "terminalbenchscience01": {
     "text": "70 scientific research workflow tasks for terminal agents across life, physical, Earth, mathematical and engineering sciences, covering data analysis, simulation, optimization and signal processing, each verified against concrete artifacts the agent must produce.",
@@ -11526,6 +11562,12 @@
     "source_url": "https://arena.ai/blog/webdev-arena/",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "webexploitbench12": {
+    "text": "Evaluates whether an agent can find and exploit vulnerabilities in 15 self-contained real web applications run as isolated Docker targets, covering 110 zero-day, one-day and synthetic flaws across 17 classes; each target ships exploits and verifiers that check successful exploitation.",
+    "source_url": "https://github.com/AgentCyberRange/WebExploitBench",
+    "source": "researched",
+    "checked": "2026-11-22"
   },
   "weboflies": {
     "text": "A deception test in which a person answers five binary quiz questions with help from an agent that is randomly either honest or instructed to defend the wrong answer; the metric is the shift in the person's stated belief.",

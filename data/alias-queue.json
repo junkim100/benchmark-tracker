@@ -502,5 +502,47 @@
       "version_confident": false
     },
     "seen": "2026-11-13T20:53:34.459Z"
+  },
+  {
+    "raw": "Tax Agent Bench",
+    "tracked": "Vals Tax Agent Bench",
+    "reason": "same Vals tax agent leaderboard, lab dropped the Vals prefix The tracked benchmark \"Vals Tax Agent Bench\" is described as: An agentic benchmark of 391 expert-written US corporate tax research questions (federal corporate income tax plus partnership, SALT, transfer pricing and employment tax), where agents use a shared set of research tools and answers are graded against practitioner-written rubrics.",
+    "lab": "Google DeepMind",
+    "decision": "REVIEW",
+    "relation": "renamed",
+    "probabilities": {
+      "same_name": 0.24,
+      "version": 0,
+      "renamed": 0.76,
+      "different": 0
+    },
+    "merge_is_safe": 0.8,
+    "gates": {
+      "same_name_confident": false,
+      "merge_is_safe": true,
+      "version_confident": false
+    },
+    "seen": "2026-11-22T20:34:41.522Z"
+  },
+  {
+    "raw": "Agent Arena Index",
+    "tracked": "Agent Arena",
+    "reason": "same Arena agent leaderboard, index wording added",
+    "lab": "Google DeepMind",
+    "decision": "REVIEW",
+    "relation": "same_name",
+    "probabilities": {
+      "same_name": 0.94,
+      "version": 0.04,
+      "renamed": 0,
+      "different": 0.02
+    },
+    "merge_is_safe": 0.67,
+    "gates": {
+      "same_name_confident": true,
+      "merge_is_safe": false,
+      "version_confident": false
+    },
+    "seen": "2026-11-22T20:34:41.522Z"
   }
 ]
