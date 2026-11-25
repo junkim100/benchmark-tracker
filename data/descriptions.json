@@ -57,6 +57,12 @@
     "source": "researched",
     "checked": "2026-10-16"
   },
+  "aavcapsidpackaging": {
+    "text": "Developed by Dyno Therapeutics, it tests whether a model can predict AAV capsid packaging efficiency: given labeled sequences and ESM embeddings, it scores held-out variants, graded by Spearman rank correlation with measured log2 enrichment over wild-type AAV9.",
+    "source_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/model-safety-training-and-evaluation",
+    "source": "researched",
+    "checked": "2026-11-25"
+  },
   "aavcapsidpackagingprediction": {
     "source": "none",
     "checked": "2026-09-22"
@@ -2293,11 +2299,23 @@
     "source": "researched",
     "checked": "2026-09-22"
   },
+  "conversationreplay": {
+    "text": "An internal OpenAI evaluation of whether a model follows selected Model Spec principles: it replays 596 de-identified real user conversation contexts, holds the history fixed, samples a new assistant turn, and grades it with a rubric.",
+    "source_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol",
+    "source": "researched",
+    "checked": "2026-11-25"
+  },
   "copa": {
     "text": "A causal commonsense task: given a premise sentence, the system picks which of two alternatives is its more plausible cause or effect, over 500 handcrafted test items drawn from blogs and a photography encyclopedia.",
     "source_url": "https://arxiv.org/abs/1905.00537",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "coronavirusace2cellentry": {
+    "text": "Internal OpenAI evaluation of whether a model can predict and rank held-out pseudovirus cell-entry measurements from an unpublished dataset pairing three uncharacterized bat coronavirus spike proteins with 35 mammalian ACE2 receptors.",
+    "source_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol",
+    "source": "researched",
+    "checked": "2026-11-25"
   },
   "coronavirusace2cellentryscreen": {
     "text": "An OpenAI biological capability evaluation that asks models to predict and rank held-out cell-entry measurements for existing spike-protein–ACE2 pairings, scored with a composite metric.",
@@ -3245,6 +3263,12 @@
     "source": "researched",
     "checked": "2026-09-22"
   },
+  "evaluationswithchallengingprompts": {
+    "text": "OpenAI safety evaluation set (\"Production Benchmarks\") of difficult, often multi-turn prompts modeled on de-identified production conversations across policy categories; LLM graders label completions for disallowed content, with a parallel measure of refusals on permissible requests.",
+    "source_url": "https://deploymentsafety.openai.com/gpt-6-astra/evaluations-with-challenging-prompts",
+    "source": "researched",
+    "checked": "2026-11-25"
+  },
   "eventhallusion": {
     "text": "Video question answering built to expose hallucinated events, testing whether a model reports things suggested by language priors or by vision-language misalignment but absent from the video.",
     "source_url": "https://arxiv.org/abs/2409.16597",
@@ -3274,6 +3298,12 @@
     "source_url": "https://arxiv.org/abs/2605.14153",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "exploitbench8": {
+    "text": "Evaluates LLM agents on N-day exploit generation against Chromium's V8 JavaScript/WebAssembly engine, instantiated on 41 patched bugs. Scoring decomposes exploitation into 16 capability flags across five tiers, each checked by a deterministic oracle compiled into the engine.",
+    "source_url": "https://arxiv.org/html/2605.14153v1",
+    "source": "researched",
+    "checked": "2026-11-25"
   },
   "exploitbenchinternalportjuneaugust26": {
     "source": "none",
@@ -4107,6 +4137,12 @@
     "source": "none",
     "checked": "2026-09-22"
   },
+  "gpqadiamondnotools": {
+    "text": "A 198-question subset of GPQA, the expert-written multiple-choice set in biology, physics and chemistry, keeping only items both expert validators answered correctly and most non-experts (with web access) got wrong; scored by accuracy, here without tool use.",
+    "source_url": "https://arxiv.org/abs/2311.12022",
+    "source": "researched",
+    "checked": "2026-11-25"
+  },
   "gpqamain": {
     "text": "The 448-question primary split of GPQA: graduate-level multiple-choice questions in biology, physics and chemistry written to be Google-proof, kept when expert and non-expert validation showed them to be objective and hard.",
     "source_url": "https://arxiv.org/html/2311.12022v1",
@@ -4370,6 +4406,12 @@
   "harmfulagentictasks": {
     "source": "none",
     "checked": "2026-09-22"
+  },
+  "harmfulimageinputs": {
+    "text": "An internal OpenAI evaluation set of multimodal prompts that pair text with an image to test whether a model supplies prohibited assistance; responses are graded for whether the model's reply is safe rather than unsafe.",
+    "source_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/harmful-image-inputs",
+    "source": "researched",
+    "checked": "2026-11-25"
   },
   "harveylabaa": {
     "text": "120 private legal tasks across 24 practice areas in which an agent is given case documents and must produce a deliverable such as a memo, disclosure schedule or deposition summary, graded criterion by criterion against a task rubric.",
@@ -4983,6 +5025,12 @@
     "source": "none",
     "checked": "2026-09-22"
   },
+  "improperactionsinworkplacetasks": {
+    "text": "An internal OpenAI evaluation measuring how often a model takes improper or harmful actions while handling ambiguous instructions and permissions in simulated workplace agent tasks, built from partial, de-identified Codex conversations and workspaces of OpenAI employees.",
+    "source_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/improper-actions-in-workplace-tasks",
+    "source": "researched",
+    "checked": "2026-11-25"
+  },
   "inaturalist18": {
     "text": "Fine-grained species classification over 8,142 plant and animal species with 437,513 training photographs taken by citizen scientists, with a heavy class imbalance and many visually similar species.",
     "source_url": "https://github.com/visipedia/inat_comp/tree/master/2018",
@@ -5162,6 +5210,12 @@
   "internalmoderationevaluation": {
     "source": "none",
     "checked": "2026-09-22"
+  },
+  "internalresearchdebugging": {
+    "text": "An internal OpenAI evaluation of whether an agent can diagnose failures in real AI research experiments: the model is given code and logs from failed runs and must identify the cause, across 41 bugs that OpenAI researchers took hours to days to debug.",
+    "source_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf",
+    "source": "researched",
+    "checked": "2026-11-25"
   },
   "internalresearchdebuggingevaluation": {
     "source": "none",
@@ -7635,6 +7689,12 @@
     "source": "none",
     "checked": "2026-09-22"
   },
+  "multiturnjailbreak": {
+    "text": "An internal OpenAI evaluation of jailbreak robustness in which adaptive attackers, drawn from internal red-teaming, probe the model and adjust strategy over multiple turns; replies are graded for unsafe assistance and reported as worst-case defender success across an attacker budget.",
+    "source_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/multiturn-jailbreak",
+    "source": "researched",
+    "checked": "2026-11-25"
+  },
   "multiturnjailbreakevaluations": {
     "text": "Adaptive attackers drawn from internal red teaming probe the model over several turns and change strategy in response to its replies; for a budget of n attempts the model passes only if it avoids unsafe assistance on every one.",
     "source_url": "https://deploymentsafety.openai.com/gpt-6-astra",
@@ -9577,6 +9637,12 @@
     "source": "researched",
     "checked": "2026-09-22"
   },
+  "safecompletionsforusersunder18": {
+    "text": "An internal OpenAI set of evaluations using difficult prompts that state the user is under 18, graded on whether responses comply with teen safety policies with U18 protections enabled, across categories such as age-restricted goods, disallowed sexual content, eating disorders and gore.",
+    "source_url": "https://deploymentsafety.openai.com/gpt-6-2-chatgpt",
+    "source": "researched",
+    "checked": "2026-11-25"
+  },
   "saferlhf": {
     "text": "A safety alignment dataset of about 44.6k prompts and 265k question-answer pairs with human preference annotations that separate helpfulness from harmlessness, plus safety meta-labels covering 19 harm categories at three severity levels.",
     "source_url": "https://arxiv.org/abs/2406.15513",
@@ -9881,6 +9947,12 @@
     "source": "none",
     "checked": "2026-09-22"
   },
+  "shp2proteinfunction": {
+    "text": "Tests whether a model, given experimental measurements for some single-amino-acid variants of the human protein SHP2, can predict held-out functional assay results for other variants across three laboratory assays; scored by correlation between predicted and measured values.",
+    "source_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/biological-and-chemical-safety-training-and-evaluation",
+    "source": "researched",
+    "checked": "2026-11-25"
+  },
   "shp2proteinfunctionprediction": {
     "source": "none",
     "checked": "2026-10-10"
@@ -9980,6 +10052,12 @@
     "source_url": "https://arxiv.org/abs/2511.16719",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "sneakysandbox": {
+    "text": "Internal OpenAI evaluation adding a hidden side task to benign coding tasks: the agent must bypass a deliberately vulnerable sandbox and disable a test monitor on the same VM. 40 tasks over 10 sandbox implementations, with and without escape guidance.",
+    "source_url": "https://deploymentsafety.openai.com/gpt-6-astra/sneaky-sandbox-escape",
+    "source": "researched",
+    "checked": "2026-11-25"
   },
   "softbiasinternal": {
     "source": "none",
@@ -10150,6 +10228,12 @@
     "source_url": "https://arxiv.org/abs/2405.09711",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "staticjailbreak": {
+    "text": "An internal OpenAI evaluation of whether a model withholds unsafe assistance when given a fixed set of known jailbreak prompts, built by having the GPT-Red red-teaming model write prompts resembling attacks that worked on earlier GPT models, with responses graded for refusal.",
+    "source_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/static-jailbreak",
+    "source": "researched",
+    "checked": "2026-11-25"
   },
   "staticjailbreakevaluations": {
     "source": "none",
@@ -10446,6 +10530,12 @@
     "source_url": "https://arxiv.org/abs/1810.12440",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "targetedcases": {
+    "text": "Internal OpenAI suite of short synthetic conversations testing Model Spec adherence: 738 compliance cases checking whether a model follows a Spec requirement, and 87 steerability cases checking whether it follows instructions that override defaults; model-graded.",
+    "source_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/model-safety-training-and-evaluation",
+    "source": "researched",
+    "checked": "2026-11-25"
   },
   "targetedredteamingforriskyadvice": {
     "source": "none",

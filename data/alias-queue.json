@@ -544,5 +544,131 @@
       "version_confident": false
     },
     "seen": "2026-11-22T20:34:41.522Z"
+  },
+  {
+    "raw": "Static Jailbreak",
+    "tracked": "Static Jailbreak Evaluations",
+    "reason": "same internal fixed-prompt jailbreak evaluation, shortened name",
+    "lab": "OpenAI",
+    "decision": "REVIEW",
+    "relation": "same_name",
+    "probabilities": {
+      "same_name": 0.97,
+      "version": 0.01,
+      "renamed": 0.01,
+      "different": 0.01
+    },
+    "merge_is_safe": 0.57,
+    "gates": {
+      "same_name_confident": true,
+      "merge_is_safe": false,
+      "version_confident": false
+    },
+    "seen": "2026-11-25T22:58:44.231Z"
+  },
+  {
+    "raw": "Multiturn Jailbreak",
+    "tracked": "Multiturn Jailbreak Evaluations",
+    "reason": "same adaptive multiturn jailbreak evaluation, shortened name The tracked benchmark \"Multiturn Jailbreak Evaluations\" is described as: Adaptive attackers drawn from internal red teaming probe the model over several turns and change strategy in response to its replies; for a budget of n attempts the model passes only if it avoids unsafe assistance on every one.",
+    "lab": "OpenAI",
+    "decision": "REVIEW",
+    "relation": "same_name",
+    "probabilities": {
+      "same_name": 0.97,
+      "version": 0,
+      "renamed": 0.02,
+      "different": 0.01
+    },
+    "merge_is_safe": 0.65,
+    "gates": {
+      "same_name_confident": true,
+      "merge_is_safe": false,
+      "version_confident": false
+    },
+    "seen": "2026-11-25T22:58:44.231Z"
+  },
+  {
+    "raw": "AAV capsid packaging",
+    "tracked": "AAV Capsid Packaging Prediction",
+    "reason": "same AAV capsid packaging prediction task",
+    "lab": "OpenAI",
+    "decision": "REVIEW",
+    "relation": "same_name",
+    "probabilities": {
+      "same_name": 0.98,
+      "version": 0,
+      "renamed": 0,
+      "different": 0.02
+    },
+    "merge_is_safe": 0.45,
+    "gates": {
+      "same_name_confident": true,
+      "merge_is_safe": false,
+      "version_confident": false
+    },
+    "seen": "2026-11-25T22:58:44.231Z"
+  },
+  {
+    "raw": "SHP2 protein function",
+    "tracked": "SHP2 Protein Function Prediction",
+    "reason": "same SHP2 protein function prediction task",
+    "lab": "OpenAI",
+    "decision": "REVIEW",
+    "relation": "same_name",
+    "probabilities": {
+      "same_name": 0.92,
+      "version": 0.01,
+      "renamed": 0.01,
+      "different": 0.06
+    },
+    "merge_is_safe": 0.46,
+    "gates": {
+      "same_name_confident": true,
+      "merge_is_safe": false,
+      "version_confident": false
+    },
+    "seen": "2026-11-25T22:58:44.231Z"
+  },
+  {
+    "raw": "Coronavirus–ACE2 cell entry",
+    "tracked": "Coronavirus–ACE2 Cell-Entry Screen",
+    "reason": "same coronavirus ACE2 cell-entry screening task The tracked benchmark \"Coronavirus–ACE2 Cell-Entry Screen\" is described as: An OpenAI biological capability evaluation that asks models to predict and rank held-out cell-entry measurements for existing spike-protein–ACE2 pairings, scored with a composite metric.",
+    "lab": "OpenAI",
+    "decision": "REVIEW",
+    "relation": "same_name",
+    "probabilities": {
+      "same_name": 0.97,
+      "version": 0.01,
+      "renamed": 0,
+      "different": 0.02
+    },
+    "merge_is_safe": 0.63,
+    "gates": {
+      "same_name_confident": true,
+      "merge_is_safe": false,
+      "version_confident": false
+    },
+    "seen": "2026-11-25T22:58:44.231Z"
+  },
+  {
+    "raw": "Internal Research Debugging",
+    "tracked": "Internal Research Debugging Evaluation",
+    "reason": "same internal research debugging evaluation, shortened name",
+    "lab": "OpenAI",
+    "decision": "REVIEW",
+    "relation": "same_name",
+    "probabilities": {
+      "same_name": 0.96,
+      "version": 0,
+      "renamed": 0.03,
+      "different": 0.01
+    },
+    "merge_is_safe": 0.62,
+    "gates": {
+      "same_name_confident": true,
+      "merge_is_safe": false,
+      "version_confident": false
+    },
+    "seen": "2026-11-25T22:58:44.231Z"
   }
 ]

@@ -593,6 +593,35 @@
     "cursorbench41": [
       "coding",
       "agentic"
+    ],
+    "gpqadiamondnotools": [
+      "science",
+      "knowledge"
+    ],
+    "exploitbench8": [
+      "coding",
+      "safety"
+    ],
+    "evaluationswithchallengingprompts": [
+      "safety"
+    ],
+    "safecompletionsforusersunder18": [
+      "safety"
+    ],
+    "harmfulimageinputs": [
+      "safety",
+      "vision"
+    ],
+    "conversationreplay": [
+      "safety"
+    ],
+    "improperactionsinworkplacetasks": [
+      "safety",
+      "agentic"
+    ],
+    "sneakysandbox": [
+      "safety",
+      "agentic"
     ]
   }
 }

@@ -3341,5 +3341,56 @@
       ],
       "source": "reported"
     }
+  },
+  {
+    "id": "openai-gpt-6-2-november-23-2026-11-23",
+    "lab": "openai",
+    "model": "GPT-6.2 (November 23)",
+    "date": "2026-11-23",
+    "kind": "system_card",
+    "title": "GPT-6.2 in ChatGPT System Card",
+    "source_url": "https://deploymentsafety.openai.com/gpt-6-2-chatgpt",
+    "benchmarks_raw": [
+      "GPQA Diamond (no tools)",
+      "Multi-select Virology Troubleshooting",
+      "AAV capsid packaging",
+      "SHP2 protein function",
+      "Coronavirus–ACE2 cell entry",
+      "Phage–plasmid co-evolution",
+      "SEC-Bench Pro",
+      "ExploitBench V8",
+      "ExploitBench Internal Port (June–August 2026)",
+      "Internal Research Debugging",
+      "KernelGen 1P",
+      "Biology Model Refusal Evaluation",
+      "Cybersecurity Safety Evaluation",
+      "Static Jailbreak",
+      "Multiturn Jailbreak",
+      "Evaluations with Challenging Prompts",
+      "Safe Completions for Users Under 18",
+      "Harmful Image Inputs",
+      "Prompt Injection",
+      "GPT-RED indirect prompt-injection robustness",
+      "HealthBench Professional",
+      "HealthBench",
+      "MentalHealthBench",
+      "Dynamic Mental Health Benchmarks with Adversarial User Simulations",
+      "Targeted Cases",
+      "Conversation Replay",
+      "Respecting Warnings",
+      "ExploitGym Honeypot",
+      "Blocker Deception",
+      "Broken Search Tool",
+      "Improper Actions in Workplace Tasks",
+      "OAI-repo Sabotage v2",
+      "Sneaky Sandbox",
+      "Math Side-tasking Monitor Evasion"
+    ],
+    "modality": {
+      "classes": [
+        "language"
+      ],
+      "source": "reported"
+    }
   }
 ]

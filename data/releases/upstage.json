@@ -633,5 +633,21 @@
       ],
       "source": "reported"
     }
+  },
+  {
+    "id": "upstage-solar-mini-4-5-preview-2026-11-23",
+    "lab": "upstage",
+    "model": "Solar Mini 4.5 Preview",
+    "date": "2026-11-23",
+    "kind": "model_release",
+    "title": "Solar Mini 4.5 Preview",
+    "source_url": "https://console.upstage.ai/docs/models/solar-mini-4-5-preview",
+    "benchmarks_raw": [],
+    "modality": {
+      "classes": [
+        "language"
+      ],
+      "source": "reported"
+    }
   }
 ]

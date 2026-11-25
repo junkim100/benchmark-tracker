@@ -5010,5 +5010,21 @@
       ],
       "source": "reported"
     }
+  },
+  {
+    "id": "google-genie-4-2026-11-18",
+    "lab": "google",
+    "model": "Genie 4",
+    "date": "2026-11-18",
+    "kind": "system_card",
+    "title": "Genie 4 - Model Card",
+    "source_url": "https://deepmind.google/models/model-cards/genie-4/",
+    "benchmarks_raw": [],
+    "modality": {
+      "classes": [
+        "video"
+      ],
+      "source": "reported"
+    }
   }
 ]

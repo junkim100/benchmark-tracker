@@ -4935,7 +4935,7 @@
       "qwen"
     ],
     "first_seen": "2025-08-05",
-    "last_seen": "2026-10-07",
+    "last_seen": "2026-11-23",
     "labs_by_year": {
       "2025": 2,
       "2026": 3
@@ -5512,7 +5512,7 @@
       "xiaomi"
     ],
     "first_seen": "2026-06-26",
-    "last_seen": "2026-11-18",
+    "last_seen": "2026-11-23",
     "labs_by_year": {
       "2026": 4
     },
@@ -6931,7 +6931,7 @@
       "xai"
     ],
     "first_seen": "2026-04-23",
-    "last_seen": "2026-10-07",
+    "last_seen": "2026-11-23",
     "labs_by_year": {
       "2026": 3
     },
@@ -15238,6 +15238,27 @@
     "recent_share": 0
   },
   {
+    "id": "aavcapsidpackaging",
+    "name": "AAV capsid packaging",
+    "lab_count": 1,
+    "labs": [
+      "openai"
+    ],
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-11-23",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "other"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
     "id": "aavcapsidpackagingprediction",
     "name": "AAV Capsid Packaging Prediction",
     "lab_count": 1,
@@ -18837,7 +18858,7 @@
       "openai"
     ],
     "first_seen": "2026-06-26",
-    "last_seen": "2026-10-07",
+    "last_seen": "2026-11-23",
     "labs_by_year": {
       "2026": 1
     },
@@ -19114,7 +19135,7 @@
       "openai"
     ],
     "first_seen": "2026-10-07",
-    "last_seen": "2026-11-17",
+    "last_seen": "2026-11-23",
     "labs_by_year": {
       "2026": 1
     },
@@ -19136,7 +19157,7 @@
       "openai"
     ],
     "first_seen": "2026-09-29",
-    "last_seen": "2026-10-30",
+    "last_seen": "2026-11-23",
     "labs_by_year": {
       "2026": 1
     },
@@ -21794,6 +21815,27 @@
     "recent_share": 0
   },
   {
+    "id": "conversationreplay",
+    "name": "Conversation Replay",
+    "lab_count": 1,
+    "labs": [
+      "openai"
+    ],
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-11-23",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "safety"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
     "id": "copa",
     "name": "COPA",
     "lab_count": 1,
@@ -21810,6 +21852,27 @@
     },
     "categories": [
       "reasoning"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
+    "id": "coronavirusace2cellentry",
+    "name": "Coronavirus–ACE2 cell entry",
+    "lab_count": 1,
+    "labs": [
+      "openai"
+    ],
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-11-23",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "other"
     ],
     "suite": null,
     "recent_share": 0
@@ -22813,7 +22876,7 @@
       "openai"
     ],
     "first_seen": "2026-10-07",
-    "last_seen": "2026-10-07",
+    "last_seen": "2026-11-23",
     "labs_by_year": {
       "2026": 1
     },
@@ -23984,7 +24047,7 @@
       "openai"
     ],
     "first_seen": "2026-05-05",
-    "last_seen": "2026-10-07",
+    "last_seen": "2026-11-23",
     "labs_by_year": {
       "2026": 1
     },
@@ -24635,6 +24698,27 @@
     "recent_share": 0
   },
   {
+    "id": "evaluationswithchallengingprompts",
+    "name": "Evaluations with Challenging Prompts",
+    "lab_count": 1,
+    "labs": [
+      "openai"
+    ],
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-11-23",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "safety"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
     "id": "eventhallusion",
     "name": "EventHallusion",
     "lab_count": 1,
@@ -24740,6 +24824,28 @@
     "recent_share": 0
   },
   {
+    "id": "exploitbench8",
+    "name": "ExploitBench V8",
+    "lab_count": 1,
+    "labs": [
+      "openai"
+    ],
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-11-23",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "coding",
+      "safety"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
     "id": "exploitbenchinternalportjuneaugust26",
     "name": "ExploitBench - Internal Port (June–August 2026)",
     "lab_count": 1,
@@ -24747,12 +24853,13 @@
       "openai"
     ],
     "first_seen": "2026-09-03",
-    "last_seen": "2026-09-03",
+    "last_seen": "2026-11-23",
     "labs_by_year": {
       "2026": 1
     },
     "labs_by_quarter": {
-      "2026-Q3": 1
+      "2026-Q3": 1,
+      "2026-Q4": 1
     },
     "categories": [
       "safety",
@@ -24791,7 +24898,7 @@
       "openai"
     ],
     "first_seen": "2026-09-03",
-    "last_seen": "2026-11-05",
+    "last_seen": "2026-11-23",
     "labs_by_year": {
       "2026": 1
     },
@@ -27111,6 +27218,28 @@
     "recent_share": 0
   },
   {
+    "id": "gpqadiamondnotools",
+    "name": "GPQA Diamond (no tools)",
+    "lab_count": 1,
+    "labs": [
+      "openai"
+    ],
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-11-23",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "science",
+      "knowledge"
+    ],
+    "suite": "gpqa",
+    "recent_share": 0
+  },
+  {
     "id": "gpqamain",
     "name": "GPQA Main",
     "lab_count": 1,
@@ -27140,7 +27269,7 @@
       "openai"
     ],
     "first_seen": "2026-10-07",
-    "last_seen": "2026-10-07",
+    "last_seen": "2026-11-23",
     "labs_by_year": {
       "2026": 1
     },
@@ -27961,6 +28090,28 @@
     },
     "categories": [
       "safety"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
+    "id": "harmfulimageinputs",
+    "name": "Harmful Image Inputs",
+    "lab_count": 1,
+    "labs": [
+      "openai"
+    ],
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-11-23",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "safety",
+      "vision"
     ],
     "suite": null,
     "recent_share": 0
@@ -29751,6 +29902,28 @@
     "recent_share": 0
   },
   {
+    "id": "improperactionsinworkplacetasks",
+    "name": "Improper Actions in Workplace Tasks",
+    "lab_count": 1,
+    "labs": [
+      "openai"
+    ],
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-11-23",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "safety",
+      "agentic"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
     "id": "inaturalist18",
     "name": "iNaturalist 2018",
     "lab_count": 1,
@@ -30392,6 +30565,27 @@
     },
     "categories": [
       "safety"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
+    "id": "internalresearchdebugging",
+    "name": "Internal Research Debugging",
+    "lab_count": 1,
+    "labs": [
+      "openai"
+    ],
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-11-23",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "coding"
     ],
     "suite": null,
     "recent_share": 0
@@ -31148,13 +31342,14 @@
       "openai"
     ],
     "first_seen": "2026-06-26",
-    "last_seen": "2026-09-03",
+    "last_seen": "2026-11-23",
     "labs_by_year": {
       "2026": 1
     },
     "labs_by_quarter": {
       "2026-Q2": 1,
-      "2026-Q3": 1
+      "2026-Q3": 1,
+      "2026-Q4": 1
     },
     "categories": [
       "other"
@@ -33690,7 +33885,7 @@
       "openai"
     ],
     "first_seen": "2026-10-30",
-    "last_seen": "2026-10-30",
+    "last_seen": "2026-11-23",
     "labs_by_year": {
       "2026": 1
     },
@@ -34402,7 +34597,7 @@
       "openai"
     ],
     "first_seen": "2026-10-07",
-    "last_seen": "2026-10-07",
+    "last_seen": "2026-11-23",
     "labs_by_year": {
       "2026": 1
     },
@@ -37416,7 +37611,7 @@
       "openai"
     ],
     "first_seen": "2026-06-03",
-    "last_seen": "2026-10-30",
+    "last_seen": "2026-11-23",
     "labs_by_year": {
       "2026": 1
     },
@@ -37516,6 +37711,27 @@
     },
     "categories": [
       "multilingual"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
+    "id": "multiturnjailbreak",
+    "name": "Multiturn Jailbreak",
+    "lab_count": 1,
+    "labs": [
+      "openai"
+    ],
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-11-23",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "safety"
     ],
     "suite": null,
     "recent_share": 0
@@ -38364,7 +38580,7 @@
       "openai"
     ],
     "first_seen": "2026-10-30",
-    "last_seen": "2026-10-30",
+    "last_seen": "2026-11-23",
     "labs_by_year": {
       "2026": 1
     },
@@ -40218,7 +40434,7 @@
       "openai"
     ],
     "first_seen": "2026-10-07",
-    "last_seen": "2026-10-30",
+    "last_seen": "2026-11-23",
     "labs_by_year": {
       "2026": 1
     },
@@ -41248,12 +41464,14 @@
       "openai"
     ],
     "first_seen": "2025-11-19",
-    "last_seen": "2025-12-11",
+    "last_seen": "2026-11-23",
     "labs_by_year": {
-      "2025": 1
+      "2025": 1,
+      "2026": 1
     },
     "labs_by_quarter": {
-      "2025-Q4": 1
+      "2025-Q4": 1,
+      "2026-Q4": 1
     },
     "categories": [
       "other"
@@ -42482,7 +42700,7 @@
       "openai"
     ],
     "first_seen": "2026-10-07",
-    "last_seen": "2026-10-30",
+    "last_seen": "2026-11-23",
     "labs_by_year": {
       "2026": 1
     },
@@ -43542,6 +43760,27 @@
     "recent_share": 0
   },
   {
+    "id": "safecompletionsforusersunder18",
+    "name": "Safe Completions for Users Under 18",
+    "lab_count": 1,
+    "labs": [
+      "openai"
+    ],
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-11-23",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "safety"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
     "id": "safetybench",
     "name": "SafetyBench",
     "lab_count": 1,
@@ -44310,6 +44549,27 @@
     "recent_share": 0
   },
   {
+    "id": "shp2proteinfunction",
+    "name": "SHP2 protein function",
+    "lab_count": 1,
+    "labs": [
+      "openai"
+    ],
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-11-23",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "science"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
     "id": "shp2proteinfunctionprediction",
     "name": "SHP2 Protein Function Prediction",
     "lab_count": 1,
@@ -44586,6 +44846,28 @@
     ],
     "suite": null,
     "recent_share": 1
+  },
+  {
+    "id": "sneakysandbox",
+    "name": "Sneaky Sandbox",
+    "lab_count": 1,
+    "labs": [
+      "openai"
+    ],
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-11-23",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "safety",
+      "agentic"
+    ],
+    "suite": null,
+    "recent_share": 0
   },
   {
     "id": "softbiasinternal",
@@ -45167,6 +45449,27 @@
     },
     "categories": [
       "other"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
+    "id": "staticjailbreak",
+    "name": "Static Jailbreak",
+    "lab_count": 1,
+    "labs": [
+      "openai"
+    ],
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-11-23",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "safety"
     ],
     "suite": null,
     "recent_share": 0
@@ -45988,6 +46291,27 @@
     ],
     "suite": null,
     "recent_share": 1
+  },
+  {
+    "id": "targetedcases",
+    "name": "Targeted Cases",
+    "lab_count": 1,
+    "labs": [
+      "openai"
+    ],
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-11-23",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "other"
+    ],
+    "suite": null,
+    "recent_share": 0
   },
   {
     "id": "targetedredteamingforriskyadvice",
