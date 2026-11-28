@@ -8,9 +8,9 @@
     "relation": "same_name",
     "probabilities": {
       "same_name": 0.89,
-      "version": 0.03,
+      "version": 0.04,
       "renamed": 0.01,
-      "different": 0.07
+      "different": 0.06
     },
     "merge_is_safe": 0.56,
     "gates": {
@@ -31,8 +31,8 @@
     "decision": "REVIEW",
     "relation": "version",
     "probabilities": {
-      "same_name": 0.45,
-      "version": 0.52,
+      "same_name": 0.47,
+      "version": 0.5,
       "renamed": 0,
       "different": 0.03
     },
@@ -55,12 +55,12 @@
     "decision": "REVIEW",
     "relation": "same_name",
     "probabilities": {
-      "same_name": 0.56,
-      "version": 0.42,
+      "same_name": 0.52,
+      "version": 0.46,
       "renamed": 0,
       "different": 0.02
     },
-    "merge_is_safe": 0.54,
+    "merge_is_safe": 0.52,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -80,9 +80,9 @@
     "relation": "version",
     "probabilities": {
       "same_name": 0.05,
-      "version": 0.86,
+      "version": 0.87,
       "renamed": 0,
-      "different": 0.09
+      "different": 0.08
     },
     "merge_is_safe": 0.24,
     "gates": {
@@ -103,12 +103,12 @@
     "decision": "REVIEW",
     "relation": "version",
     "probabilities": {
-      "same_name": 0.46,
-      "version": 0.54,
+      "same_name": 0.48,
+      "version": 0.52,
       "renamed": 0,
       "different": 0
     },
-    "merge_is_safe": 0.55,
+    "merge_is_safe": 0.59,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -127,10 +127,10 @@
     "decision": "SUITE",
     "relation": "version",
     "probabilities": {
-      "same_name": 0.22,
+      "same_name": 0.23,
       "version": 0.76,
       "renamed": 0.01,
-      "different": 0.01
+      "different": 0
     },
     "merge_is_safe": 0.56,
     "gates": {
@@ -156,7 +156,7 @@
       "renamed": 0,
       "different": 0.41
     },
-    "merge_is_safe": 0.05,
+    "merge_is_safe": 0.04,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -204,7 +204,7 @@
       "renamed": 0,
       "different": 0.01
     },
-    "merge_is_safe": 0.29,
+    "merge_is_safe": 0.26,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -228,7 +228,7 @@
       "renamed": 0,
       "different": 0
     },
-    "merge_is_safe": 0.8,
+    "merge_is_safe": 0.78,
     "gates": {
       "same_name_confident": true,
       "merge_is_safe": true,
@@ -247,12 +247,12 @@
     "decision": "REVIEW",
     "relation": "version",
     "probabilities": {
-      "same_name": 0.46,
-      "version": 0.54,
+      "same_name": 0.47,
+      "version": 0.53,
       "renamed": 0,
       "different": 0
     },
-    "merge_is_safe": 0.73,
+    "merge_is_safe": 0.74,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": true,
@@ -271,12 +271,12 @@
     "decision": "SUITE",
     "relation": "version",
     "probabilities": {
-      "same_name": 0.27,
-      "version": 0.73,
+      "same_name": 0.29,
+      "version": 0.71,
       "renamed": 0,
       "different": 0
     },
-    "merge_is_safe": 0.63,
+    "merge_is_safe": 0.62,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -295,12 +295,12 @@
     "decision": "REVIEW",
     "relation": "same_name",
     "probabilities": {
-      "same_name": 0.67,
-      "version": 0.18,
+      "same_name": 0.61,
+      "version": 0.23,
       "renamed": 0.01,
-      "different": 0.14
+      "different": 0.15
     },
-    "merge_is_safe": 0.39,
+    "merge_is_safe": 0.4,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -319,10 +319,10 @@
     "decision": "REVIEW",
     "relation": "same_name",
     "probabilities": {
-      "same_name": 0.94,
+      "same_name": 0.93,
       "version": 0.03,
       "renamed": 0.01,
-      "different": 0.02
+      "different": 0.03
     },
     "merge_is_safe": 0.64,
     "gates": {
@@ -343,9 +343,9 @@
     "decision": "REVIEW",
     "relation": "same_name",
     "probabilities": {
-      "same_name": 0.56,
+      "same_name": 0.57,
       "version": 0.43,
-      "renamed": 0.01,
+      "renamed": 0,
       "different": 0
     },
     "merge_is_safe": 0.82,
@@ -367,12 +367,12 @@
     "decision": "REVIEW",
     "relation": "same_name",
     "probabilities": {
-      "same_name": 0.81,
+      "same_name": 0.82,
       "version": 0.01,
       "renamed": 0,
-      "different": 0.18
+      "different": 0.17
     },
-    "merge_is_safe": 0.45,
+    "merge_is_safe": 0.49,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -391,12 +391,12 @@
     "decision": "REVIEW",
     "relation": "same_name",
     "probabilities": {
-      "same_name": 0.71,
-      "version": 0.27,
-      "renamed": 0.02,
+      "same_name": 0.79,
+      "version": 0.2,
+      "renamed": 0.01,
       "different": 0
     },
-    "merge_is_safe": 0.67,
+    "merge_is_safe": 0.64,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -415,12 +415,12 @@
     "decision": "REVIEW",
     "relation": "same_name",
     "probabilities": {
-      "same_name": 0.9,
+      "same_name": 0.92,
       "version": 0.01,
-      "renamed": 0.01,
-      "different": 0.08
+      "renamed": 0,
+      "different": 0.07
     },
-    "merge_is_safe": 0.51,
+    "merge_is_safe": 0.45,
     "gates": {
       "same_name_confident": true,
       "merge_is_safe": false,
@@ -439,12 +439,12 @@
     "decision": "SUITE",
     "relation": "version",
     "probabilities": {
-      "same_name": 0.3,
-      "version": 0.69,
+      "same_name": 0.22,
+      "version": 0.78,
       "renamed": 0,
-      "different": 0.01
+      "different": 0
     },
-    "merge_is_safe": 0.63,
+    "merge_is_safe": 0.61,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -468,7 +468,7 @@
       "renamed": 0,
       "different": 0.01
     },
-    "merge_is_safe": 0.23,
+    "merge_is_safe": 0.22,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -487,12 +487,12 @@
     "decision": "REVIEW",
     "relation": "same_name",
     "probabilities": {
-      "same_name": 0.87,
+      "same_name": 0.89,
       "version": 0.03,
-      "renamed": 0.03,
-      "different": 0.07
+      "renamed": 0.02,
+      "different": 0.06
     },
-    "merge_is_safe": 0.63,
+    "merge_is_safe": 0.65,
     "gates": {
       "same_name_confident": true,
       "merge_is_safe": false,
@@ -516,7 +516,7 @@
       "renamed": 0,
       "different": 0
     },
-    "merge_is_safe": 0.18,
+    "merge_is_safe": 0.16,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -535,12 +535,12 @@
     "decision": "REVIEW",
     "relation": "same_name",
     "probabilities": {
-      "same_name": 0.62,
-      "version": 0.38,
+      "same_name": 0.63,
+      "version": 0.37,
       "renamed": 0,
       "different": 0
     },
-    "merge_is_safe": 0.84,
+    "merge_is_safe": 0.8,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": true,
@@ -564,7 +564,7 @@
       "renamed": 0,
       "different": 0.03
     },
-    "merge_is_safe": 0.39,
+    "merge_is_safe": 0.43,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -607,12 +607,12 @@
     "decision": "REVIEW",
     "relation": "same_name",
     "probabilities": {
-      "same_name": 0.52,
-      "version": 0.48,
+      "same_name": 0.55,
+      "version": 0.45,
       "renamed": 0,
       "different": 0
     },
-    "merge_is_safe": 0.75,
+    "merge_is_safe": 0.79,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": true,
@@ -636,7 +636,7 @@
       "renamed": 0,
       "different": 0.01
     },
-    "merge_is_safe": 0.21,
+    "merge_is_safe": 0.2,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -655,12 +655,12 @@
     "decision": "REVIEW",
     "relation": "same_name",
     "probabilities": {
-      "same_name": 0.6,
-      "version": 0.39,
+      "same_name": 0.65,
+      "version": 0.34,
       "renamed": 0.01,
       "different": 0
     },
-    "merge_is_safe": 0.86,
+    "merge_is_safe": 0.87,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": true,
@@ -679,12 +679,12 @@
     "decision": "REVIEW",
     "relation": "same_name",
     "probabilities": {
-      "same_name": 0.68,
-      "version": 0.24,
-      "renamed": 0.01,
-      "different": 0.07
+      "same_name": 0.75,
+      "version": 0.2,
+      "renamed": 0,
+      "different": 0.05
     },
-    "merge_is_safe": 0.65,
+    "merge_is_safe": 0.68,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -703,12 +703,12 @@
     "decision": "REVIEW",
     "relation": "different",
     "probabilities": {
-      "same_name": 0.24,
-      "version": 0.09,
-      "renamed": 0.03,
-      "different": 0.64
+      "same_name": 0.31,
+      "version": 0.07,
+      "renamed": 0.04,
+      "different": 0.58
     },
-    "merge_is_safe": 0.26,
+    "merge_is_safe": 0.28,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -727,12 +727,12 @@
     "decision": "REVIEW",
     "relation": "same_name",
     "probabilities": {
-      "same_name": 0.82,
+      "same_name": 0.81,
       "version": 0.15,
-      "renamed": 0,
+      "renamed": 0.01,
       "different": 0.03
     },
-    "merge_is_safe": 0.54,
+    "merge_is_safe": 0.51,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -756,7 +756,7 @@
       "renamed": 0,
       "different": 0
     },
-    "merge_is_safe": 0.44,
+    "merge_is_safe": 0.47,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -799,12 +799,12 @@
     "decision": "REVIEW",
     "relation": "same_name",
     "probabilities": {
-      "same_name": 0.78,
-      "version": 0.2,
+      "same_name": 0.83,
+      "version": 0.15,
       "renamed": 0,
       "different": 0.02
     },
-    "merge_is_safe": 0.53,
+    "merge_is_safe": 0.58,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -828,7 +828,7 @@
       "renamed": 0,
       "different": 0
     },
-    "merge_is_safe": 0.49,
+    "merge_is_safe": 0.41,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -852,7 +852,7 @@
       "renamed": 0,
       "different": 0.01
     },
-    "merge_is_safe": 0.19,
+    "merge_is_safe": 0.23,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -876,7 +876,7 @@
       "renamed": 0,
       "different": 0
     },
-    "merge_is_safe": 0.24,
+    "merge_is_safe": 0.25,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -892,19 +892,19 @@
     "tracked": "Real-World Finance v1",
     "reason": "Both cite the same source page, https://claude.com/blog/opus-4-6-finance. \"Real-World Finance\" is described as: An Anthropic internal evaluation spanning roughly 50 investment and financial analysis use cases across spreadsheets, slide decks and document generation and review, scored with a mix of rubrics and preference judgements covering domain knowledge, task completeness, accuracy and presentation. \"Real-World Finance v1\" is described as: An internal Anthropic eval covering about 50 investment and financial analysis use cases across spreadsheets, slide decks and documents, run with code execution and tool use harnesses and graded by rubrics and preferences for domain knowledge, completeness and presentation. Found by scanning descriptions: same source, one name contains the other.",
     "lab": "anthropic",
-    "decision": "SUITE",
+    "decision": "REVIEW",
     "relation": "version",
     "probabilities": {
-      "same_name": 0.33,
-      "version": 0.6,
-      "renamed": 0.06,
+      "same_name": 0.36,
+      "version": 0.59,
+      "renamed": 0.04,
       "different": 0.01
     },
-    "merge_is_safe": 0.5,
+    "merge_is_safe": 0.49,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
-      "version_confident": true
+      "version_confident": false
     },
     "_ids": [
       "realworldfinance",
@@ -917,14 +917,14 @@
     "reason": "Both cite the same source page, https://arxiv.org/abs/2510.17950. \"RoboChallenge Table30\" is described as: 30 tabletop manipulation tasks run on real UR5, Franka Panda, ARX-5 and Cobot Magic Aloha arms hosted online, each rolled out 10 times and graded on task success plus a staged progress score with deductions for retries. \"RoboChallenge Table30 v1\" is described as: 30 tabletop manipulation tasks executed on a fleet of online-hosted real robots, stressing precise 3D placement, occlusion and multi-view perception, memory of progress, and long-horizon sequences, scored by success rate and a partial-progress score. Found by scanning descriptions: same source, one name contains the other.",
     "lab": "qwen",
     "decision": "REVIEW",
-    "relation": "same_name",
+    "relation": "version",
     "probabilities": {
-      "same_name": 0.5,
-      "version": 0.49,
+      "same_name": 0.48,
+      "version": 0.51,
       "renamed": 0.01,
       "different": 0
     },
-    "merge_is_safe": 0.72,
+    "merge_is_safe": 0.74,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": true,
@@ -943,12 +943,12 @@
     "decision": "REVIEW",
     "relation": "different",
     "probabilities": {
-      "same_name": 0.22,
-      "version": 0.29,
-      "renamed": 0.01,
-      "different": 0.48
+      "same_name": 0.31,
+      "version": 0.23,
+      "renamed": 0.02,
+      "different": 0.44
     },
-    "merge_is_safe": 0.23,
+    "merge_is_safe": 0.21,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -967,12 +967,12 @@
     "decision": "REVIEW",
     "relation": "same_name",
     "probabilities": {
-      "same_name": 0.59,
+      "same_name": 0.63,
       "version": 0.17,
       "renamed": 0.01,
-      "different": 0.23
+      "different": 0.19
     },
-    "merge_is_safe": 0.41,
+    "merge_is_safe": 0.39,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -996,7 +996,7 @@
       "renamed": 0,
       "different": 0.01
     },
-    "merge_is_safe": 0.36,
+    "merge_is_safe": 0.4,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -1015,12 +1015,12 @@
     "decision": "SUITE",
     "relation": "version",
     "probabilities": {
-      "same_name": 0.1,
-      "version": 0.79,
+      "same_name": 0.08,
+      "version": 0.82,
       "renamed": 0,
-      "different": 0.11
+      "different": 0.1
     },
-    "merge_is_safe": 0.21,
+    "merge_is_safe": 0.22,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -1039,8 +1039,8 @@
     "decision": "REVIEW",
     "relation": "same_name",
     "probabilities": {
-      "same_name": 0.73,
-      "version": 0.26,
+      "same_name": 0.76,
+      "version": 0.23,
       "renamed": 0.01,
       "different": 0
     },
@@ -1063,8 +1063,8 @@
     "decision": "SUITE",
     "relation": "version",
     "probabilities": {
-      "same_name": 0.24,
-      "version": 0.75,
+      "same_name": 0.26,
+      "version": 0.73,
       "renamed": 0.01,
       "different": 0
     },
@@ -1087,12 +1087,12 @@
     "decision": "REVIEW",
     "relation": "same_name",
     "probabilities": {
-      "same_name": 0.9,
-      "version": 0.08,
+      "same_name": 0.91,
+      "version": 0.07,
       "renamed": 0,
       "different": 0.02
     },
-    "merge_is_safe": 0.66,
+    "merge_is_safe": 0.68,
     "gates": {
       "same_name_confident": true,
       "merge_is_safe": false,
@@ -1112,11 +1112,11 @@
     "relation": "same_name",
     "probabilities": {
       "same_name": 0.65,
-      "version": 0.28,
-      "renamed": 0,
-      "different": 0.07
+      "version": 0.26,
+      "renamed": 0.01,
+      "different": 0.08
     },
-    "merge_is_safe": 0.61,
+    "merge_is_safe": 0.58,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -1140,7 +1140,7 @@
       "renamed": 0.01,
       "different": 0
     },
-    "merge_is_safe": 0.68,
+    "merge_is_safe": 0.69,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,
@@ -1159,12 +1159,12 @@
     "decision": "SUITE",
     "relation": "version",
     "probabilities": {
-      "same_name": 0.2,
-      "version": 0.73,
+      "same_name": 0.21,
+      "version": 0.71,
       "renamed": 0,
-      "different": 0.07
+      "different": 0.08
     },
-    "merge_is_safe": 0.39,
+    "merge_is_safe": 0.41,
     "gates": {
       "same_name_confident": false,
       "merge_is_safe": false,

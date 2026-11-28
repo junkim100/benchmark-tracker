@@ -1752,5 +1752,24 @@
       ],
       "source": "reported"
     }
+  },
+  {
+    "id": "zai-glm-5-4-2026-11-23",
+    "lab": "zai",
+    "model": "GLM-5.4",
+    "date": "2026-11-23",
+    "kind": "model_release",
+    "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+    "source_url": "https://z.ai/blog/glm-5.4",
+    "benchmarks_raw": [
+      "GPQA-Diamond",
+      "MMLU-Pro"
+    ],
+    "modality": {
+      "classes": [
+        "language"
+      ],
+      "source": "reported"
+    }
   }
 ]
