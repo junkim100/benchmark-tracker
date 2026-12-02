@@ -85,6 +85,12 @@
     "source": "researched",
     "checked": "2026-09-22"
   },
+  "activitynet": {
+    "text": "A video dataset of untrimmed web videos labeled with human activity classes organized in a semantic taxonomy, with temporal segment annotations supporting untrimmed and trimmed activity classification and temporal activity detection.",
+    "source_url": "https://openaccess.thecvf.com/content_cvpr_2015/html/Heilbron_ActivityNet_A_Large-Scale_2015_CVPR_paper.html",
+    "source": "researched",
+    "checked": "2026-12-02"
+  },
   "activitynetcap": {
     "text": "20k videos totalling 849 hours annotated with 100k natural-language event descriptions, each carrying its own start and end time, for detecting and describing every event in a video.",
     "source_url": "https://arxiv.org/abs/1705.00754",
@@ -1232,6 +1238,12 @@
     "source_url": "https://arxiv.org/abs/2308.16884",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "bench": {
+    "text": "Speech-recognition benchmark of 4,270 caller utterances from 250 phone calls with an AI banking agent in English, Spanish, Turkish, Vietnamese and Mandarin, centered on form-field inputs; scored by Utterance Error Rate, an LLM judge of whether a transcript preserves meaning.",
+    "source_url": "https://arxiv.org/abs/2609.32082",
+    "source": "researched",
+    "checked": "2026-12-02"
   },
   "benchcad": {
     "text": "17,900 execution-verified CadQuery programs across 106 industrial part families (bevel gears, compression springs, twist drills and others), posed as visual and code question answering, image-to-code generation and instruction-guided code editing.",
@@ -2850,6 +2862,12 @@
   "dialogmandarin": {
     "source": "none",
     "checked": "2026-09-22"
+  },
+  "didemo": {
+    "text": "DiDeMo tests temporal grounding of language in video: given a text query and an unedited 25-30s personal video divided into five-second segments, a model must select the referred moment. It has 10k+ videos with 40k+ localized descriptions.",
+    "source_url": "https://arxiv.org/pdf/1708.01641",
+    "source": "researched",
+    "checked": "2026-12-02"
   },
   "digitalcardgame": {
     "text": "AgentBench's card-game environment, a simplified version of Aquawar in which the agent controls a team of four fish cards in turn-based battles against an algorithmic opponent and is scored on win rate.",
@@ -5876,6 +5894,12 @@
     "source_url": "https://arxiv.org/abs/2506.11928",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "livekitbenchmark": {
+    "text": "LiveKit's end-of-turn benchmark (eot-bench): an open harness plus dataset of real human-to-agent turns with aligned audio and text context in 14 languages, replaying live turn-taking decisions to score turn-detection models on false cut-offs against latency.",
+    "source_url": "https://github.com/livekit/eot-bench",
+    "source": "researched",
+    "checked": "2026-12-02"
   },
   "liveqa": {
     "text": "Consumer health questions sent to the US National Library of Medicine and curated for the TREC 2017 medical task, each with a long reference answer written by a librarian; one of the long-form sets in Google's MultiMedQA.",
@@ -9000,6 +9024,12 @@
     "source_url": "https://arxiv.org/abs/2407.11214",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "pvd": {
+    "text": "A video retrieval benchmark from the PE Video Dataset: 15K held-out video clips paired with model-generated captions refined by human annotators, used to test fine-grained video-caption alignment via retrieval recall.",
+    "source_url": "https://arxiv.org/pdf/2504.13181",
+    "source": "researched",
+    "checked": "2026-12-02"
   },
   "qasper": {
     "text": "5,049 information-seeking questions over 1,585 NLP papers, written by practitioners who saw only the title and abstract and answered by a different set of practitioners from the full text, who also mark the supporting paragraphs.",

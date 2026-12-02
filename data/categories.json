@@ -622,6 +622,25 @@
     "sneakysandbox": [
       "safety",
       "agentic"
+    ],
+    "activitynet": [
+      "vision"
+    ],
+    "pvd": [
+      "vision"
+    ],
+    "didemo": [
+      "vision"
+    ],
+    "artificialanalysisbenchmark": [
+      "speech"
+    ],
+    "bench": [
+      "speech"
+    ],
+    "livekitbenchmark": [
+      "speech",
+      "agentic"
     ]
   }
 }

@@ -5026,5 +5026,21 @@
       ],
       "source": "reported"
     }
+  },
+  {
+    "id": "google-cellgemma-2026-12-02",
+    "lab": "google",
+    "model": "CellGemma",
+    "date": "2026-12-02",
+    "kind": "model_release",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "benchmarks_raw": [],
+    "modality": {
+      "classes": [
+        "other"
+      ],
+      "source": "reported"
+    }
   }
 ]

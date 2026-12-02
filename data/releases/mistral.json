@@ -1504,5 +1504,57 @@
       ],
       "source": "reported"
     }
+  },
+  {
+    "id": "mistral-mistral-multimodal-embed-clipstral-2026-11-30",
+    "lab": "mistral",
+    "model": "Mistral Multimodal Embed (Clipstral)",
+    "date": "2026-11-30",
+    "kind": "model_release",
+    "title": "Introducing Mistral Multimodal Embed",
+    "source_url": "https://mistral.ai/news/mistral-multimodal-embed/",
+    "benchmarks_raw": [
+      "XM3600",
+      "DOCCI",
+      "ActivityNet",
+      "PVD",
+      "DiDeMo"
+    ],
+    "modality": {
+      "classes": [
+        "embedding"
+      ],
+      "source": "reported"
+    }
+  },
+  {
+    "id": "mistral-voxtral-transcribe-3-2026-12-01",
+    "lab": "mistral",
+    "model": "Voxtral Transcribe 3",
+    "date": "2026-12-01",
+    "kind": "technical_report",
+    "title": "Voxtral Transcribe 3: Under the hood.",
+    "source_url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+    "benchmarks_raw": [
+      "FLEURS",
+      "FLEURS 45",
+      "FLEURS 35",
+      "AMI-IHM",
+      "AMI-SDM",
+      "Switchboard",
+      "Switchboard CallHome",
+      "AISHELL-4",
+      "Artificial Analysis Benchmark",
+      "AgentTalk",
+      "Earnings-22",
+      "μ-Bench",
+      "LiveKit benchmark"
+    ],
+    "modality": {
+      "classes": [
+        "speech"
+      ],
+      "source": "reported"
+    }
   }
 ]

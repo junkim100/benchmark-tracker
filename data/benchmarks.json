@@ -2446,7 +2446,7 @@
       "qwen"
     ],
     "first_seen": "2023-08-22",
-    "last_seen": "2026-09-18",
+    "last_seen": "2026-12-01",
     "labs_by_year": {
       "2023": 3,
       "2024": 3,
@@ -2464,7 +2464,8 @@
       "2025-Q3": 3,
       "2026-Q1": 2,
       "2026-Q2": 2,
-      "2026-Q3": 2
+      "2026-Q3": 2,
+      "2026-Q4": 1
     },
     "categories": [
       "speech"
@@ -8701,7 +8702,7 @@
       "qwen"
     ],
     "first_seen": "2026-09-14",
-    "last_seen": "2026-10-20",
+    "last_seen": "2026-12-01",
     "labs_by_year": {
       "2026": 2
     },
@@ -10006,6 +10007,32 @@
     ],
     "suite": null,
     "recent_share": 1
+  },
+  {
+    "id": "docci",
+    "name": "DOCCI",
+    "lab_count": 2,
+    "labs": [
+      "google",
+      "mistral"
+    ],
+    "first_seen": "2024-12-04",
+    "last_seen": "2026-11-30",
+    "labs_by_year": {
+      "2024": 1,
+      "2026": 2
+    },
+    "labs_by_quarter": {
+      "2024-Q4": 1,
+      "2026-Q1": 1,
+      "2026-Q2": 1,
+      "2026-Q4": 1
+    },
+    "categories": [
+      "other"
+    ],
+    "suite": null,
+    "recent_share": 0
   },
   {
     "id": "eclektic",
@@ -15015,6 +15042,34 @@
     "recent_share": 0
   },
   {
+    "id": "xm3600",
+    "name": "XM3600",
+    "lab_count": 2,
+    "labs": [
+      "google",
+      "mistral"
+    ],
+    "first_seen": "2023-12-19",
+    "last_seen": "2026-11-30",
+    "labs_by_year": {
+      "2023": 1,
+      "2024": 1,
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2023-Q4": 1,
+      "2024-Q2": 1,
+      "2024-Q3": 1,
+      "2024-Q4": 1,
+      "2026-Q4": 1
+    },
+    "categories": [
+      "other"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
     "id": "xstorycloze",
     "name": "XStoryCloze",
     "lab_count": 2,
@@ -15342,6 +15397,27 @@
     },
     "categories": [
       "other"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
+    "id": "activitynet",
+    "name": "ActivityNet",
+    "lab_count": 1,
+    "labs": [
+      "mistral"
+    ],
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "vision"
     ],
     "suite": null,
     "recent_share": 0
@@ -15869,7 +15945,7 @@
       "mistral"
     ],
     "first_seen": "2026-10-20",
-    "last_seen": "2026-10-20",
+    "last_seen": "2026-12-01",
     "labs_by_year": {
       "2026": 1
     },
@@ -16425,7 +16501,7 @@
       "mistral"
     ],
     "first_seen": "2026-02-04",
-    "last_seen": "2026-10-20",
+    "last_seen": "2026-12-01",
     "labs_by_year": {
       "2026": 1
     },
@@ -16447,7 +16523,7 @@
       "mistral"
     ],
     "first_seen": "2026-02-04",
-    "last_seen": "2026-10-20",
+    "last_seen": "2026-12-01",
     "labs_by_year": {
       "2026": 1
     },
@@ -18568,6 +18644,27 @@
     },
     "categories": [
       "multilingual"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
+    "id": "bench",
+    "name": "μ-Bench",
+    "lab_count": 1,
+    "labs": [
+      "mistral"
+    ],
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "speech"
     ],
     "suite": null,
     "recent_share": 0
@@ -23362,6 +23459,27 @@
     "recent_share": 0
   },
   {
+    "id": "didemo",
+    "name": "DiDeMo",
+    "lab_count": 1,
+    "labs": [
+      "mistral"
+    ],
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "vision"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
     "id": "digitalcardgame",
     "name": "Digital Card Game",
     "lab_count": 1,
@@ -23487,30 +23605,6 @@
     ],
     "suite": null,
     "recent_share": 1
-  },
-  {
-    "id": "docci",
-    "name": "DOCCI",
-    "lab_count": 1,
-    "labs": [
-      "google"
-    ],
-    "first_seen": "2024-12-04",
-    "last_seen": "2026-05-26",
-    "labs_by_year": {
-      "2024": 1,
-      "2026": 1
-    },
-    "labs_by_quarter": {
-      "2024-Q4": 1,
-      "2026-Q1": 1,
-      "2026-Q2": 1
-    },
-    "categories": [
-      "other"
-    ],
-    "suite": null,
-    "recent_share": 0
   },
   {
     "id": "doccitestpivots",
@@ -24113,7 +24207,7 @@
       "mistral"
     ],
     "first_seen": "2025-07-15",
-    "last_seen": "2026-10-20",
+    "last_seen": "2026-12-01",
     "labs_by_year": {
       "2025": 1,
       "2026": 1
@@ -25722,7 +25816,7 @@
       "mistral"
     ],
     "first_seen": "2026-10-20",
-    "last_seen": "2026-10-20",
+    "last_seen": "2026-12-01",
     "labs_by_year": {
       "2026": 1
     },
@@ -25744,7 +25838,7 @@
       "mistral"
     ],
     "first_seen": "2026-10-20",
-    "last_seen": "2026-10-20",
+    "last_seen": "2026-12-01",
     "labs_by_year": {
       "2026": 1
     },
@@ -32759,6 +32853,28 @@
       "coding"
     ],
     "suite": "livecodebench",
+    "recent_share": 0
+  },
+  {
+    "id": "livekitbenchmark",
+    "name": "LiveKit benchmark",
+    "lab_count": 1,
+    "labs": [
+      "mistral"
+    ],
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "speech",
+      "agentic"
+    ],
+    "suite": null,
     "recent_share": 0
   },
   {
@@ -41676,6 +41792,27 @@
     "recent_share": 1
   },
   {
+    "id": "pvd",
+    "name": "PVD",
+    "lab_count": 1,
+    "labs": [
+      "mistral"
+    ],
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "vision"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
     "id": "qasper",
     "name": "Qasper",
     "lab_count": 1,
@@ -46073,7 +46210,7 @@
       "mistral"
     ],
     "first_seen": "2025-07-15",
-    "last_seen": "2026-10-20",
+    "last_seen": "2026-12-01",
     "labs_by_year": {
       "2025": 1,
       "2026": 1
@@ -46097,7 +46234,7 @@
       "mistral"
     ],
     "first_seen": "2026-10-20",
-    "last_seen": "2026-10-20",
+    "last_seen": "2026-12-01",
     "labs_by_year": {
       "2026": 1
     },
@@ -50176,31 +50313,6 @@
     "labs_by_quarter": {
       "2023-Q2": 1,
       "2023-Q4": 1
-    },
-    "categories": [
-      "other"
-    ],
-    "suite": null,
-    "recent_share": 0
-  },
-  {
-    "id": "xm3600",
-    "name": "XM3600",
-    "lab_count": 1,
-    "labs": [
-      "google"
-    ],
-    "first_seen": "2023-12-19",
-    "last_seen": "2024-12-04",
-    "labs_by_year": {
-      "2023": 1,
-      "2024": 1
-    },
-    "labs_by_quarter": {
-      "2023-Q4": 1,
-      "2024-Q2": 1,
-      "2024-Q3": 1,
-      "2024-Q4": 1
     },
     "categories": [
       "other"
