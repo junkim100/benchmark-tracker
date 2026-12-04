@@ -888,5 +888,22 @@
       ],
       "source": "reported"
     }
+  },
+  {
+    "id": "xiaomi-xiaomi-robotics-u1-2026-12-01",
+    "lab": "xiaomi",
+    "model": "Xiaomi-Robotics-U1",
+    "date": "2026-12-01",
+    "kind": "technical_report",
+    "title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
+    "source_url": "https://arxiv.org/abs/2612.01730",
+    "benchmarks_raw": [],
+    "modality": {
+      "classes": [
+        "image",
+        "robotics"
+      ],
+      "source": "reported"
+    }
   }
 ]

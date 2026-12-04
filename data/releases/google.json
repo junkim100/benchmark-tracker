@@ -5042,5 +5042,53 @@
       ],
       "source": "reported"
     }
+  },
+  {
+    "id": "google-gemini-4-live-gemini-4-live-translate-2026-12-02",
+    "lab": "google",
+    "model": "Gemini 4 Live, Gemini 4 Live Translate",
+    "date": "2026-12-02",
+    "kind": "model_release",
+    "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "benchmarks_raw": [
+      "Tau Voice v2",
+      "AA Time to First Audio",
+      "AA Speech Reasoning vs Speed",
+      "FLORAS",
+      "ACL 60/60",
+      "MCIF",
+      "OmniInteract",
+      "ProactiveVideoQA"
+    ],
+    "modality": {
+      "classes": [
+        "speech"
+      ],
+      "source": "reported"
+    }
+  },
+  {
+    "id": "google-gemini-4-audio-live-live-translate-2026-12-02",
+    "lab": "google",
+    "model": "Gemini 4 Audio (Live, Live Translate)",
+    "date": "2026-12-02",
+    "kind": "system_card",
+    "title": "Gemini 4 Audio (Live, Live Translate) - Model Card",
+    "source_url": "https://deepmind.google/models/model-cards/gemini-4-audio/",
+    "benchmarks_raw": [
+      "Artificial Analysis Evaluations",
+      "OmniInteract",
+      "ProactiveVideoQA",
+      "FLORAS",
+      "ACL 60/60",
+      "MCIF"
+    ],
+    "modality": {
+      "classes": [
+        "speech"
+      ],
+      "source": "reported"
+    }
   }
 ]

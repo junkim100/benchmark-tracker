@@ -641,6 +641,57 @@
     "livekitbenchmark": [
       "speech",
       "agentic"
+    ],
+    "swebenchpro2hard": [
+      "coding",
+      "agentic"
+    ],
+    "kofficebench": [
+      "agentic",
+      "multilingual"
+    ],
+    "artificialanalysisintelligenceindex501": [
+      "other"
+    ],
+    "frontiercodeaa20": [
+      "coding"
+    ],
+    "apexagents11": [
+      "agentic"
+    ],
+    "work360": [
+      "agentic",
+      "knowledge"
+    ],
+    "tauvoice2": [
+      "speech",
+      "agentic"
+    ],
+    "aatimetofirstaudio": [
+      "speech"
+    ],
+    "aaspeechreasoningvsspeed": [
+      "speech",
+      "reasoning"
+    ],
+    "floras": [
+      "speech",
+      "multilingual"
+    ],
+    "acl6060": [
+      "speech",
+      "multilingual"
+    ],
+    "mcif": [
+      "speech",
+      "multilingual"
+    ],
+    "omniinteract": [
+      "vision",
+      "speech"
+    ],
+    "artificialanalysisevaluations": [
+      "speech"
     ]
   }
 }

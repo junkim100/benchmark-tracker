@@ -51,11 +51,23 @@
     "source": "researched",
     "checked": "2026-09-22"
   },
+  "aaspeechreasoningvsspeed": {
+    "text": "Artificial Analysis pairing of its Speech Reasoning benchmark — accuracy of native audio models on Big Bench Audio's 1,000 spoken reasoning questions — with Time to First Audio, the mean seconds to the first output audio token over the same question set.",
+    "source_url": "https://artificialanalysis.ai/methodology/speech-to-speech-benchmarking",
+    "source": "researched",
+    "checked": "2026-12-04"
+  },
   "aaspeechtospeechindex": {
     "text": "An aggregate index for native audio (speech-to-speech) models from Artificial Analysis, combining four equally weighted components: speech reasoning (Big Bench Audio), agentic performance (\"\\u03c4-Voice\"), arena preference Elo converted to a score, and task success rate.",
     "source_url": "https://artificialanalysis.ai/methodology/speech-to-speech-benchmarking",
     "source": "researched",
     "checked": "2026-10-16"
+  },
+  "aatimetofirstaudio": {
+    "text": "Artificial Analysis latency metric for text-to-speech models: time from submitting the full text to when speech becomes audible, combining first audio chunk arrival with leading silence (first 10 ms window above -40 dBFS), measured daily on 12 prompts across four length bands.",
+    "source_url": "https://artificialanalysis.ai/methodology/text-to-speech",
+    "source": "researched",
+    "checked": "2026-12-04"
   },
   "aavcapsidpackaging": {
     "text": "Developed by Dyno Therapeutics, it tests whether a model can predict AAV capsid packaging efficiency: given labeled sequences and ESM embeddings, it scores held-out variants, graded by Spearman rank correlation with measured log2 enrichment over wild-type AAV9.",
@@ -84,6 +96,12 @@
     "source_url": "https://arxiv.org/abs/2501.12851",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "acl6060": {
+    "text": "Evaluation sets for speech translation of ACL 2022 conference talks from English into 10 target languages, with human transcripts and translations of unsegmented audio, scored with resegmentation and a terminology-based metric.",
+    "source_url": "https://aclanthology.org/2023.iwslt-1.2/",
+    "source": "researched",
+    "checked": "2026-12-04"
   },
   "activitynet": {
     "text": "A video dataset of untrimmed web videos labeled with human activity classes organized in a semantic taxonomy, with temporal segment annotations supporting untrimmed and trimmed activity classification and temporal activity detection.",
@@ -646,6 +664,12 @@
     "source_url": "https://www.mercor.com/apex/apex-agents-leaderboard/",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "apexagents11": {
+    "text": "Mercor's benchmark for long-horizon, cross-application professional-services work: 240 tasks written by investment banking, consulting, and corporate law practitioners, run in simulated worlds with files and tools and graded against expert binary rubric criteria.",
+    "source_url": "https://huggingface.co/datasets/mercor/apex-agents-v1.1",
+    "source": "researched",
+    "checked": "2026-12-04"
   },
   "apexbench": {
     "source": "none",
@@ -3677,6 +3701,12 @@
     "source": "researched",
     "checked": "2026-09-22"
   },
+  "floras": {
+    "text": "FLORAS is a 50-language speech benchmark built from raw long-form conversational YouTube audio, with 1- to 3-way parallel labels for long-form ASR, X-to-English speech translation, and summarization; translation and summary labels come from LLM pseudo-labeling with human verification.",
+    "source_url": "https://huggingface.co/datasets/espnet/floras",
+    "source": "researched",
+    "checked": "2026-12-04"
+  },
   "flores": {
     "text": "A many-way parallel machine translation evaluation set built from Wikipedia sentences and translated by professional translators into a large set of languages, so any translation direction can be scored on aligned references.",
     "source_url": "https://arxiv.org/abs/2106.03193",
@@ -3800,6 +3830,12 @@
     "source_url": "https://cognition.com/blog/frontier-code-2.0",
     "source": "researched",
     "checked": "2026-11-10"
+  },
+  "frontiercodeaa20": {
+    "text": "Artificial Analysis' run of Cognition's private FrontierCode 2.0: 132 agentic coding tasks asking a model to make a change to a real open-source repository, graded on whether the change is good enough for a maintainer to merge.",
+    "source_url": "https://artificialanalysis.ai/evaluations/frontiercode-2-0",
+    "source": "researched",
+    "checked": "2026-12-04"
   },
   "frontierfinance": {
     "text": "An open set of 220 expert-written investment research queries, each scored against source-attributed rubric items marked must-have or informational, spanning screening, earnings analysis, company research and macro work.",
@@ -5541,6 +5577,10 @@
     "source": "researched",
     "checked": "2026-09-22"
   },
+  "kofficebench": {
+    "source": "none",
+    "checked": "2026-12-04"
+  },
   "kofinancebench": {
     "source": "none",
     "checked": "2026-09-22"
@@ -6414,6 +6454,12 @@
     "source_url": "https://arxiv.org/abs/2406.07436",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "mcif": {
+    "text": "MCIF is a human-annotated benchmark built from recorded scientific talks that tests instruction following across speech, video and text in English, German, Italian and Chinese, covering recognition, translation, question answering and summarization over short- and long-form inputs.",
+    "source_url": "https://arxiv.org/abs/2507.19634",
+    "source": "researched",
+    "checked": "2026-12-04"
   },
   "mcpatlas": {
     "text": "A benchmark of 1,000 human-written natural language tasks run against 36 production MCP servers exposing 220 tools. Prompts name no server or tool, and answers are graded against atomic factual claims grounded in tool output.",
@@ -8202,6 +8248,12 @@
     "source_url": "https://arxiv.org/abs/2602.22897",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "omniinteract": {
+    "text": "Evaluates omnimodal LLMs via native online streaming inference over continuous real-time audio-visual streams that retain spoken queries, visual events and ambient sounds; scores answer quality, timing, interruption handling and context resumption.",
+    "source_url": "https://arxiv.org/html/2605.26485v1",
+    "source": "researched",
+    "checked": "2026-12-04"
   },
   "omnilabel": {
     "text": "Language-based object detection over more than 25,000 images with over 28,000 free-form object descriptions, each of which may refer to one, several or no objects, scored by a modified average precision.",
@@ -10423,6 +10475,12 @@
     "source": "researched",
     "checked": "2026-09-22"
   },
+  "swebenchpro2hard": {
+    "text": "A 51-task subset of SWE-Bench Pro V2, a revised set of long-horizon repository-level software engineering tasks; the subset was chosen from tasks that reference models failed plus expert audit, and agent patches are graded by hardened test verifiers.",
+    "source_url": "https://arxiv.org/abs/2610.24206",
+    "source": "researched",
+    "checked": "2026-12-04"
+  },
   "swebenchverifiedmini": {
     "text": "A 50-instance subset of SWE-bench Verified picked to keep roughly the same difficulty and test pass-rate distribution as the full 500 problems, while needing about 5GB instead of 130GB of container storage.",
     "source_url": "https://huggingface.co/datasets/MariusHobbhahn/swe-bench-verified-mini",
@@ -10698,6 +10756,12 @@
     "source_url": "https://arxiv.org/abs/2603.13686",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "tauvoice2": {
+    "text": "The voice-v2 track of τ-bench 2.0: full-duplex real-time audio runs in which a simulated caller speaks across six languages and three customer-service domains, scored on task completion from database and tool checks plus judged call quality.",
+    "source_url": "https://github.com/sierra-research/tau2-bench",
+    "source": "researched",
+    "checked": "2026-12-04"
   },
   "tauvoicebanking": {
     "source": "none",
@@ -11970,6 +12034,12 @@
     "source_url": "https://arxiv.org/abs/1905.01489",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "work360": {
+    "text": "Work360 is Qwen's in-house evaluation of models on professional and industrial work tasks, organized by a hierarchical taxonomy of 26 top-level domains, 182 sub-domains and 721 fine-grained specialized fields; reported alongside per-task token use and cost.",
+    "source_url": "https://www.alibabacloud.com/blog/alibaba-cloud-brings-qwen4-max-to-the-enterprise-an-ai-colleague-that-plans-builds-and-delivers-finished-work_603786",
+    "source": "researched",
+    "checked": "2026-12-04"
   },
   "workspacebench": {
     "text": "388 curated tasks set in five simulated professional workspaces holding 20,476 files across 74 file types, testing whether an agent can explore a noisy workspace and find, interpret and combine the files a task depends on.",

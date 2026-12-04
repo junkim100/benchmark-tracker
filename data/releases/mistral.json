@@ -1556,5 +1556,37 @@
       ],
       "source": "reported"
     }
+  },
+  {
+    "id": "mistral-crashtral-2026-12-02",
+    "lab": "mistral",
+    "model": "Crashtral",
+    "date": "2026-12-02",
+    "kind": "technical_report",
+    "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
+    "source_url": "https://arxiv.org/abs/2612.04257",
+    "benchmarks_raw": [],
+    "modality": {
+      "classes": [
+        "other"
+      ],
+      "source": "reported"
+    }
+  },
+  {
+    "id": "mistral-mistral-crash-dynamics-crashtral-2026-12-03",
+    "lab": "mistral",
+    "model": "Mistral Crash Dynamics (Crashtral)",
+    "date": "2026-12-03",
+    "kind": "model_release",
+    "title": "Introducing Mistral Crash Dynamics.",
+    "source_url": "https://mistral.ai/news/mistral-crash-dynamics/",
+    "benchmarks_raw": [],
+    "modality": {
+      "classes": [
+        "other"
+      ],
+      "source": "reported"
+    }
   }
 ]

@@ -4920,5 +4920,30 @@
       ],
       "source": "reported"
     }
+  },
+  {
+    "id": "qwen-qwen4-35b-a3b-2026-12-04",
+    "lab": "qwen",
+    "model": "Qwen4-35B-A3B",
+    "date": "2026-12-04",
+    "kind": "model_release",
+    "title": "Qwen/Qwen4-35B-A3B",
+    "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "benchmarks_raw": [
+      "Terminal Bench 4.1",
+      "FrontierCode-AA 2.0",
+      "AA-Briefcase v1.1",
+      "AutomationBench-AA",
+      "APEX-Agents v1.1",
+      "Work360",
+      "GPQA Diamond",
+      "DeepSWE"
+    ],
+    "modality": {
+      "classes": [
+        "language"
+      ],
+      "source": "reported"
+    }
   }
 ]

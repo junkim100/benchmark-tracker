@@ -649,5 +649,33 @@
       ],
       "source": "reported"
     }
+  },
+  {
+    "id": "upstage-solar-mini-4-5-2026-12-03",
+    "lab": "upstage",
+    "model": "Solar Mini 4.5",
+    "date": "2026-12-03",
+    "kind": "model_release",
+    "title": "Introducing Solar Mini 4.5",
+    "source_url": "https://www.upstage.ai/blog/en/solar-mini-4-5",
+    "benchmarks_raw": [
+      "Terminal-Bench 2.1",
+      "SWE-bench Pro v2 Hard",
+      "DeepSWE v1.1",
+      "NL2Repo",
+      "OfficeQA Pro",
+      "JobBench",
+      "SpreadsheetBench v2",
+      "Ko-GDPval",
+      "K-OfficeBench",
+      "KBL",
+      "Artificial Analysis Intelligence Index v5.0.1"
+    ],
+    "modality": {
+      "classes": [
+        "language"
+      ],
+      "source": "reported"
+    }
   }
 ]

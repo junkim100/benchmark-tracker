@@ -159,3 +159,17 @@
 {"at":"2026-12-02T12:13:15.721Z","raw":"Artificial Analysis Benchmark","cats":["speech"],"lab":"Mistral AI"}
 {"at":"2026-12-02T12:13:15.721Z","raw":"μ-Bench","cats":["speech"],"lab":"Mistral AI"}
 {"at":"2026-12-02T12:13:15.721Z","raw":"LiveKit benchmark","cats":["speech","agentic"],"lab":"Mistral AI"}
+{"at":"2026-12-04T21:51:03.503Z","raw":"SWE-bench Pro v2 Hard","cats":["coding","agentic"],"lab":"Upstage"}
+{"at":"2026-12-04T21:51:03.503Z","raw":"K-OfficeBench","cats":["agentic","multilingual"],"lab":"Upstage"}
+{"at":"2026-12-04T21:51:03.503Z","raw":"Artificial Analysis Intelligence Index v5.0.1","cats":["other"],"lab":"Upstage"}
+{"at":"2026-12-04T21:51:03.503Z","raw":"FrontierCode-AA 2.0","cats":["coding"],"lab":"Qwen"}
+{"at":"2026-12-04T21:51:03.503Z","raw":"APEX-Agents v1.1","cats":["agentic"],"lab":"Qwen"}
+{"at":"2026-12-04T21:51:03.503Z","raw":"Work360","cats":["agentic","knowledge"],"lab":"Qwen"}
+{"at":"2026-12-04T21:51:03.503Z","raw":"Tau Voice v2","cats":["speech","agentic"],"lab":"Google DeepMind"}
+{"at":"2026-12-04T21:51:03.503Z","raw":"AA Time to First Audio","cats":["speech"],"lab":"Google DeepMind"}
+{"at":"2026-12-04T21:51:03.503Z","raw":"AA Speech Reasoning vs Speed","cats":["speech","reasoning"],"lab":"Google DeepMind"}
+{"at":"2026-12-04T21:51:03.503Z","raw":"FLORAS","cats":["speech","multilingual"],"lab":"Google DeepMind"}
+{"at":"2026-12-04T21:51:03.503Z","raw":"ACL 60/60","cats":["speech","multilingual"],"lab":"Google DeepMind"}
+{"at":"2026-12-04T21:51:03.503Z","raw":"MCIF","cats":["speech","multilingual"],"lab":"Google DeepMind"}
+{"at":"2026-12-04T21:51:03.503Z","raw":"OmniInteract","cats":["vision","speech"],"lab":"Google DeepMind"}
+{"at":"2026-12-04T21:51:03.503Z","raw":"Artificial Analysis Evaluations","cats":["speech"],"lab":"Google DeepMind"}
