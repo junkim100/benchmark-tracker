@@ -5090,5 +5090,43 @@
       ],
       "source": "reported"
     }
+  },
+  {
+    "id": "google-medgemma-2-2026-12-03",
+    "lab": "google",
+    "model": "MedGemma 2",
+    "date": "2026-12-03",
+    "kind": "model_release",
+    "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+    "source_url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+    "benchmarks_raw": [],
+    "modality": {
+      "classes": [
+        "language"
+      ],
+      "source": "reported"
+    }
+  },
+  {
+    "id": "google-medgemma-2-2026-12-03",
+    "lab": "google",
+    "model": "MedGemma 2",
+    "date": "2026-12-03",
+    "kind": "blog_post",
+    "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+    "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+    "benchmarks_raw": [
+      "MedAgentBench",
+      "AgentEHR",
+      "MedCalc-Bench",
+      "MedCalc-Bench-Verified",
+      "ClinSeek-Bench"
+    ],
+    "modality": {
+      "classes": [
+        "language"
+      ],
+      "source": "reported"
+    }
   }
 ]

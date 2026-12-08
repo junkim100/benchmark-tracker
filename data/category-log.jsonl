@@ -173,3 +173,7 @@
 {"at":"2026-12-04T21:51:03.503Z","raw":"MCIF","cats":["speech","multilingual"],"lab":"Google DeepMind"}
 {"at":"2026-12-04T21:51:03.503Z","raw":"OmniInteract","cats":["vision","speech"],"lab":"Google DeepMind"}
 {"at":"2026-12-04T21:51:03.503Z","raw":"Artificial Analysis Evaluations","cats":["speech"],"lab":"Google DeepMind"}
+{"at":"2026-12-08T03:24:30.469Z","raw":"MedAgentBench","cats":["agentic","science"],"lab":"Google DeepMind"}
+{"at":"2026-12-08T03:24:30.469Z","raw":"AgentEHR","cats":["agentic","science"],"lab":"Google DeepMind"}
+{"at":"2026-12-08T03:24:30.469Z","raw":"MedCalc-Bench","cats":["science","math"],"lab":"Google DeepMind"}
+{"at":"2026-12-08T03:24:30.469Z","raw":"ClinSeek-Bench","cats":["science","knowledge"],"lab":"Google DeepMind"}

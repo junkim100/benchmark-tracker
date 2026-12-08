@@ -692,6 +692,22 @@
     ],
     "artificialanalysisevaluations": [
       "speech"
+    ],
+    "medagentbench": [
+      "agentic",
+      "science"
+    ],
+    "agentehr": [
+      "agentic",
+      "science"
+    ],
+    "medcalcbench": [
+      "science",
+      "math"
+    ],
+    "clinseekbench": [
+      "science",
+      "knowledge"
     ]
   }
 }
