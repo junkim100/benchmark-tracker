@@ -177,3 +177,29 @@
 {"at":"2026-12-08T03:24:30.469Z","raw":"AgentEHR","cats":["agentic","science"],"lab":"Google DeepMind"}
 {"at":"2026-12-08T03:24:30.469Z","raw":"MedCalc-Bench","cats":["science","math"],"lab":"Google DeepMind"}
 {"at":"2026-12-08T03:24:30.469Z","raw":"ClinSeek-Bench","cats":["science","knowledge"],"lab":"Google DeepMind"}
+{"at":"2026-12-11T06:54:09.126Z","raw":"Artificial Analysis Intelligence Index v5.0.2","cats":["other","reasoning"],"lab":"Upstage"}
+{"at":"2026-12-11T06:54:09.126Z","raw":"Bench CAD (Edit)","cats":["coding","other"],"lab":"Upstage"}
+{"at":"2026-12-11T06:54:09.126Z","raw":"Kernel Bench (L2)","cats":["coding"],"lab":"Upstage"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"ALE v1.1 (text-only)","cats":["agentic"],"lab":"Upstage"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"FrontierScience-Olympiad","cats":["science"],"lab":"Upstage"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"CritPt v2 (Hard Subset, AA)","cats":["science","reasoning"],"lab":"Upstage"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"Meeting Speaker Diarization","cats":["speech"],"lab":"Qwen"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"Speech and Speaker Attribute Identification","cats":["speech"],"lab":"Qwen"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"Sound Effects and Music Understanding","cats":["speech"],"lab":"Qwen"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"General Audio Understanding","cats":["speech"],"lab":"Qwen"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"Artificial Analysis","cats":["speech"],"lab":"Google DeepMind"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"Simple Voice Queries (SVQ)","cats":["speech"],"lab":"Google DeepMind"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"Visual Design","cats":["vision"],"lab":"Google DeepMind"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"Color Control","cats":["vision"],"lab":"Google DeepMind"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"Font Control","cats":["vision"],"lab":"Google DeepMind"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"World Knowledge","cats":["knowledge","vision"],"lab":"Google DeepMind"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"Text Rendering","cats":["vision"],"lab":"Google DeepMind"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"Transparency","cats":["vision"],"lab":"Google DeepMind"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"Agentic Thinking","cats":["agentic","vision"],"lab":"Google DeepMind"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"Layered SVG","cats":["vision"],"lab":"Google DeepMind"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"Character Consistency","cats":["vision"],"lab":"Google DeepMind"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"Mask/Ink-Based Editing","cats":["vision"],"lab":"Google DeepMind"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"Layer Decomposition","cats":["vision"],"lab":"Google DeepMind"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"Product Consistency","cats":["vision"],"lab":"Google DeepMind"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"Stylization","cats":["vision"],"lab":"Google DeepMind"}
+{"at":"2026-12-11T06:54:09.127Z","raw":"Precise Edit","cats":["vision"],"lab":"Google DeepMind"}

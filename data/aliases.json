@@ -247,5 +247,6 @@
   "Speech Agent Arena Elo": "speechagentarena",
   "FinWorkBench (Finch)": "finchfinworkbench",
   "Vals Legal Research Bench": "legalresearchbench",
-  "MKA": "multimodalknowledgeagentmka"
+  "MKA": "multimodalknowledgeagentmka",
+  "Terminal-Bench 4.1 (AA)": "terminalbench41"
 }

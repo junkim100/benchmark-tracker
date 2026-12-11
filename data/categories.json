@@ -708,6 +708,89 @@
     "clinseekbench": [
       "science",
       "knowledge"
+    ],
+    "artificialanalysisintelligenceindex502": [
+      "other",
+      "reasoning"
+    ],
+    "benchcadedit": [
+      "coding",
+      "other"
+    ],
+    "kernelbenchl2": [
+      "coding"
+    ],
+    "ale11textonly": [
+      "agentic"
+    ],
+    "frontierscienceolympiad": [
+      "science"
+    ],
+    "critpt2hardsubsetaa": [
+      "science",
+      "reasoning"
+    ],
+    "meetingspeakerdiarization": [
+      "speech"
+    ],
+    "speechandspeakerattributeidentification": [
+      "speech"
+    ],
+    "soundeffectsandmusicunderstanding": [
+      "speech"
+    ],
+    "generalaudiounderstanding": [
+      "speech"
+    ],
+    "artificialanalysis": [
+      "speech"
+    ],
+    "simplevoicequeriessvq": [
+      "speech"
+    ],
+    "visualdesign": [
+      "vision"
+    ],
+    "colorcontrol": [
+      "vision"
+    ],
+    "fontcontrol": [
+      "vision"
+    ],
+    "worldknowledge": [
+      "knowledge",
+      "vision"
+    ],
+    "textrendering": [
+      "vision"
+    ],
+    "transparency": [
+      "vision"
+    ],
+    "agenticthinking": [
+      "agentic",
+      "vision"
+    ],
+    "layeredsvg": [
+      "vision"
+    ],
+    "characterconsistency": [
+      "vision"
+    ],
+    "maskinkbasedediting": [
+      "vision"
+    ],
+    "layerdecomposition": [
+      "vision"
+    ],
+    "productconsistency": [
+      "vision"
+    ],
+    "stylization": [
+      "vision"
+    ],
+    "preciseedit": [
+      "vision"
     ]
   }
 }

@@ -670,5 +670,47 @@
       "version_confident": false
     },
     "seen": "2026-11-25T22:58:44.231Z"
+  },
+  {
+    "raw": "SWE Bench V2 Pro hard",
+    "tracked": "SWE-bench Pro v2 Hard",
+    "reason": "same hard split of SWE-bench Pro v2 The tracked benchmark \"SWE-bench Pro v2 Hard\" is described as: A 51-task subset of SWE-Bench Pro V2, a revised set of long-horizon repository-level software engineering tasks; the subset was chosen from tasks that reference models failed plus expert audit, and agent patches are graded by hardened test verifiers.",
+    "lab": "Upstage",
+    "decision": "REVIEW",
+    "relation": "same_name",
+    "probabilities": {
+      "same_name": 0.95,
+      "version": 0.04,
+      "renamed": 0,
+      "different": 0.01
+    },
+    "merge_is_safe": 0.61,
+    "gates": {
+      "same_name_confident": true,
+      "merge_is_safe": false,
+      "version_confident": false
+    },
+    "seen": "2026-12-11T06:54:09.126Z"
+  },
+  {
+    "raw": "GDPval (Elo)",
+    "tracked": "GDPval",
+    "reason": "same benchmark, Elo scoring noted The tracked benchmark \"GDPval\" is described as: Real work tasks from 44 occupations in the industries contributing most to GDP, written by professionals averaging 14 years of experience, with model deliverables blind-compared against the human ones by expert graders.",
+    "lab": "Upstage",
+    "decision": "REVIEW",
+    "relation": "same_name",
+    "probabilities": {
+      "same_name": 0.77,
+      "version": 0.17,
+      "renamed": 0.01,
+      "different": 0.05
+    },
+    "merge_is_safe": 0.56,
+    "gates": {
+      "same_name_confident": false,
+      "merge_is_safe": false,
+      "version_confident": false
+    },
+    "seen": "2026-12-11T06:54:09.126Z"
   }
 ]

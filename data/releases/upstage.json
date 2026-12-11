@@ -677,5 +677,51 @@
       ],
       "source": "reported"
     }
+  },
+  {
+    "id": "upstage-solar-mini-4-5-2026-12-08",
+    "lab": "upstage",
+    "model": "Solar Mini 4.5",
+    "date": "2026-12-08",
+    "kind": "technical_report",
+    "title": "Inside Solar Mini 4.5: Hybrid Attention for Efficient Long-Context Inference",
+    "source_url": "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog",
+    "benchmarks_raw": [
+      "Artificial Analysis Intelligence Index v5.0.2",
+      "Terminal-Bench 2.1",
+      "Terminal-Bench 4.1 (AA)",
+      "SWE Bench V2 Pro hard",
+      "DeepSWE",
+      "NL2Repo",
+      "Bench CAD (Edit)",
+      "3D Code Bench",
+      "Kernel Bench (L2)",
+      "CyberGym",
+      "SEC Bench Pro",
+      "GDPval (Elo)",
+      "Spreadsheet Bench v2",
+      "JobBench",
+      "OfficeQA Pro",
+      "AutomationBench (AA)",
+      "HLE (w/tools)",
+      "ALE v1.1 (text-only)",
+      "HLE-Diamond",
+      "GPQA-Diamond",
+      "FrontierScience-Olympiad",
+      "CritPt v2 (Hard Subset, AA)",
+      "KMMLU-Pro",
+      "KBank-MMLU",
+      "KorMedMCQA",
+      "KBL",
+      "Ko-GDPval",
+      "RULER",
+      "MMLU"
+    ],
+    "modality": {
+      "classes": [
+        "language"
+      ],
+      "source": "reported"
+    }
   }
 ]

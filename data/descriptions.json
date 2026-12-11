@@ -437,6 +437,12 @@
     "source": "researched",
     "checked": "2026-09-22"
   },
+  "ale11textonly": {
+    "text": "Agents' Last Exam (ALE) evaluates agents on long-horizon professional workflows from a 55-subdomain, 13-cluster O*NET-based taxonomy; v1.1 exposes 122 public tasks, graded programmatically on produced deliverables, with private tasks rotating in over time.",
+    "source_url": "https://arxiv.org/html/2606.05405v1",
+    "source": "researched",
+    "checked": "2026-12-11"
+  },
   "alfred": {
     "text": "Household tasks in interactive 3D environments where an agent turns a high-level goal plus step-by-step directives into actions from egocentric vision, covering 25,000 natural language directives.",
     "source_url": "https://arxiv.org/abs/1912.01734",
@@ -1280,6 +1286,12 @@
     "source_url": "https://github.com/BenchCAD-org/benchcad-2-main",
     "source": "researched",
     "checked": "2026-11-10"
+  },
+  "benchcadedit": {
+    "text": "CodeEdit split of BenchCAD: given a natural-language instruction and an existing CadQuery program for an industrial part, the model must produce the edited program, scored by normalized voxel IoU against the reference geometry.",
+    "source_url": "https://github.com/BenchCAD/BenchCAD-main",
+    "source": "researched",
+    "checked": "2026-12-11"
   },
   "berkeleyfunctioncalling4benchmark": {
     "text": "The fourth version of the Berkeley function-calling evaluation, which adds an agentic block: 100 human-written multihop questions answered with search and URL-fetch tools under injected network failures, a memory read and write section, and a format sensitivity section across languages.",
@@ -3873,6 +3885,12 @@
     "source": "researched",
     "checked": "2026-09-22"
   },
+  "frontierscienceolympiad": {
+    "text": "The Olympiad track of OpenAI's FrontierScience benchmark: 100 original short-answer physics, chemistry and biology problems written by international olympiad medalists and coaches, graded by a model judge against reference answers.",
+    "source_url": "https://arxiv.org/abs/2601.21165",
+    "source": "researched",
+    "checked": "2026-12-11"
+  },
   "frontierscienceresearch": {
     "text": "The research track of FrontierScience: open-ended PhD-level sub-tasks of real scientific work in physics, chemistry and biology, written and verified by working scientists and graded against granular rubrics covering the solution process, not just the final answer.",
     "source_url": "https://arxiv.org/abs/2601.21165",
@@ -4027,6 +4045,12 @@
     "source": "researched",
     "checked": "2026-09-23"
   },
+  "gdpvalelo": {
+    "text": "Runs the 220 open GDPval tasks, drawn from 44 occupations in 9 industries, in which a model agent produces work deliverables; blind head-to-head judgments between model submissions are aggregated into an Elo rating.",
+    "source_url": "https://artificialanalysis.ai/evaluations/gdpval-aa",
+    "source": "researched",
+    "checked": "2026-12-11"
+  },
   "geckonum": {
     "text": "Prompts that probe numerical reasoning in text-to-image models, covering exact and approximate object counts, linguistic quantifiers, the concept of zero and fractional quantities, paired with human annotations of the generated images.",
     "source_url": "https://arxiv.org/abs/2406.14774",
@@ -4100,6 +4124,10 @@
     "source_url": "https://www.kimi.ai/blog/kimi-k2-5",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "generalaudiounderstanding": {
+    "source": "none",
+    "checked": "2026-12-11"
   },
   "geneturing": {
     "text": "Genomics question answering grouped into four categories: nomenclature, genomic location, functional analysis and sequence alignment, each module asking for a short factual answer of the kind found in genomic databases.",
@@ -5457,6 +5485,12 @@
     "source": "none",
     "checked": "2026-09-22"
   },
+  "kernelbenchl2": {
+    "text": "KernelBench asks a model to replace a PyTorch module with a custom GPU kernel; Level 2 is its 100-task tier of fused operator sequences. Generated kernels are compiled, checked for numerical equivalence against the PyTorch reference, then timed against it (fast_p).",
+    "source_url": "https://scalingintelligence.stanford.edu/pubs/kernelbench.pdf",
+    "source": "researched",
+    "checked": "2026-12-11"
+  },
   "kernelbenchl3": {
     "text": "The hardest of KernelBench's three tiers: 50 full PyTorch model architectures drawn from popular GitHub repositories, for which a model must write faster GPU kernels that still match the reference outputs on random inputs.",
     "source_url": "https://arxiv.org/abs/2502.10517",
@@ -6594,6 +6628,12 @@
     "source_url": "https://arxiv.org/abs/2501.18362",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "meetingspeakerdiarization": {
+    "text": "Aggregate meeting-diarization evaluation defined in the Qwen-Audio-3.1-Captioner report: a model must mark who speaks when on Mandarin AISHELL-4 and English AMI-SDM recordings, scored via diarization error rate and cpWER.",
+    "source_url": "https://arxiv.org/html/2612.14740",
+    "source": "researched",
+    "checked": "2026-12-11"
   },
   "megabench": {
     "text": "505 realistic multimodal tasks with more than 8,000 samples from 16 expert annotators, whose answers can be numbers, phrases, code, LaTeX, coordinates, JSON or free text and are checked by over 40 task-specific metrics rather than multiple choice.",
@@ -10083,6 +10123,12 @@
     "source": "researched",
     "checked": "2026-09-22"
   },
+  "simplevoicequeriessvq": {
+    "text": "Simple Voice Questions (SVQ) is a multilingual set of about 177,000 short spoken queries recorded in 26 locales and 17 languages under clean and noisy conditions, used in MSEB to score transcription, retrieval and reranking of audio queries.",
+    "source_url": "https://huggingface.co/datasets/google/mseb_svq",
+    "source": "researched",
+    "checked": "2026-12-11"
+  },
   "simplevqa": {
     "text": "A multimodal factuality benchmark of short natural language questions about images, spread over nine tasks and nine topic domains, with static reference answers graded by an LLM judge.",
     "source_url": "https://arxiv.org/abs/2502.13059",
@@ -10175,6 +10221,12 @@
     "source": "researched",
     "checked": "2026-09-22"
   },
+  "soundeffectsandmusicunderstanding": {
+    "text": "Internal Qwen benchmark of 142 film and TV clips rating a captioner's descriptions of music and other sound events; an event hits only if a predicted segment overlaps it in time and is graded at least 3 of 5 semantically.",
+    "source_url": "https://arxiv.org/abs/2612.14740",
+    "source": "researched",
+    "checked": "2026-12-11"
+  },
   "spacexaimtseval": {
     "source": "none",
     "checked": "2026-09-22"
@@ -10192,6 +10244,12 @@
     "source_url": "https://artificialanalysis.ai/articles/announcing-the-speech-agent-arena",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "speechandspeakerattributeidentification": {
+    "text": "An internal Qwen evaluation set used in the Qwen-Audio-3.1-Captioner report, testing identification of speech and speaker attributes through subtasks such as Chinese dialect identification and speaker age-group classification, scored by per-task accuracy.",
+    "source_url": "https://arxiv.org/html/2612.14740",
+    "source": "researched",
+    "checked": "2026-12-11"
   },
   "speechio": {
     "text": "Mandarin speech recognition test sets transcribed by paid professional annotators, drawn from news broadcasts, interviews, live streams, podcasts and film, and scored by character error rate.",
@@ -10428,6 +10486,12 @@
     "source_url": "https://huggingface.co/datasets/ScaleAI/SWE-Atlas-QnA",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "swebench2prohard": {
+    "text": "The 51-task Hard subset of SWE-Bench Pro V2, holding tasks that at least two of five model families failed. Each task is a real pull request; the agent's patch is re-graded by hidden fail-to-pass tests in a fresh container.",
+    "source_url": "https://arxiv.org/abs/2610.24206",
+    "source": "researched",
+    "checked": "2026-12-11"
   },
   "swebenchagentless": {
     "text": "SWE-bench solved with the Agentless scaffold, a fixed three-phase pipeline of fault localization, patch repair and patch validation, with no autonomous tool use or planning by the model.",

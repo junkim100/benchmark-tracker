@@ -4945,5 +4945,30 @@
       ],
       "source": "reported"
     }
+  },
+  {
+    "id": "qwen-qwen-audio-3-1-captioner-2026-12-09",
+    "lab": "qwen",
+    "model": "Qwen-Audio-3.1-Captioner",
+    "date": "2026-12-09",
+    "kind": "technical_report",
+    "title": "Qwen-Audio-3.1-Captioner Technical Report",
+    "source_url": "https://arxiv.org/abs/2612.14740",
+    "benchmarks_raw": [
+      "Meeting Speaker Diarization",
+      "AISHELL-4",
+      "AMI",
+      "AMI-SDM",
+      "SpotSound-Bench",
+      "Speech and Speaker Attribute Identification",
+      "Sound Effects and Music Understanding",
+      "General Audio Understanding"
+    ],
+    "modality": {
+      "classes": [
+        "speech"
+      ],
+      "source": "reported"
+    }
   }
 ]

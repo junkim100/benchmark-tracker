@@ -59,7 +59,7 @@
       "zai"
     ],
     "first_seen": "2024-03-04",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-08",
     "labs_by_year": {
       "2024": 5,
       "2025": 11,
@@ -77,7 +77,7 @@
       "2026-Q1": 8,
       "2026-Q2": 8,
       "2026-Q3": 6,
-      "2026-Q4": 2
+      "2026-Q4": 3
     },
     "categories": [
       "science"
@@ -242,7 +242,7 @@
       "zai"
     ],
     "first_seen": "2023-02-27",
-    "last_seen": "2026-08-31",
+    "last_seen": "2026-12-08",
     "labs_by_year": {
       "2023": 10,
       "2024": 10,
@@ -264,7 +264,8 @@
       "2025-Q4": 3,
       "2026-Q1": 6,
       "2026-Q2": 2,
-      "2026-Q3": 2
+      "2026-Q3": 2,
+      "2026-Q4": 1
     },
     "categories": [
       "knowledge"
@@ -795,7 +796,7 @@
       "zai"
     ],
     "first_seen": "2026-05-19",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-08",
     "labs_by_year": {
       "2026": 11
     },
@@ -898,6 +899,43 @@
     ],
     "suite": null,
     "recent_share": 1
+  },
+  {
+    "id": "cybergym",
+    "name": "CyberGym",
+    "lab_count": 10,
+    "labs": [
+      "anthropic",
+      "deepseek",
+      "google",
+      "meta",
+      "moonshot",
+      "openai",
+      "upstage",
+      "xai",
+      "xiaomi",
+      "zai"
+    ],
+    "first_seen": "2025-09-29",
+    "last_seen": "2026-12-08",
+    "labs_by_year": {
+      "2025": 1,
+      "2026": 10
+    },
+    "labs_by_quarter": {
+      "2025-Q3": 1,
+      "2025-Q4": 1,
+      "2026-Q1": 3,
+      "2026-Q2": 4,
+      "2026-Q3": 5,
+      "2026-Q4": 2
+    },
+    "categories": [
+      "safety",
+      "coding"
+    ],
+    "suite": null,
+    "recent_share": 13
   },
   {
     "id": "docvqa",
@@ -1237,42 +1275,6 @@
     ],
     "suite": "arc",
     "recent_share": 2
-  },
-  {
-    "id": "cybergym",
-    "name": "CyberGym",
-    "lab_count": 9,
-    "labs": [
-      "anthropic",
-      "deepseek",
-      "google",
-      "meta",
-      "moonshot",
-      "openai",
-      "xai",
-      "xiaomi",
-      "zai"
-    ],
-    "first_seen": "2025-09-29",
-    "last_seen": "2026-10-08",
-    "labs_by_year": {
-      "2025": 1,
-      "2026": 9
-    },
-    "labs_by_quarter": {
-      "2025-Q3": 1,
-      "2025-Q4": 1,
-      "2026-Q1": 3,
-      "2026-Q2": 4,
-      "2026-Q3": 5,
-      "2026-Q4": 1
-    },
-    "categories": [
-      "safety",
-      "coding"
-    ],
-    "suite": null,
-    "recent_share": 13
   },
   {
     "id": "gpqa",
@@ -2110,7 +2112,7 @@
       "zai"
     ],
     "first_seen": "2026-04-16",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-08",
     "labs_by_year": {
       "2026": 7
     },
@@ -2433,6 +2435,35 @@
     "recent_share": 2
   },
   {
+    "id": "deepswe",
+    "name": "DeepSWE",
+    "lab_count": 6,
+    "labs": [
+      "deepseek",
+      "meta",
+      "moonshot",
+      "qwen",
+      "upstage",
+      "zai"
+    ],
+    "first_seen": "2026-06-16",
+    "last_seen": "2026-12-08",
+    "labs_by_year": {
+      "2026": 6
+    },
+    "labs_by_quarter": {
+      "2026-Q2": 1,
+      "2026-Q3": 3,
+      "2026-Q4": 3
+    },
+    "categories": [
+      "coding",
+      "agentic"
+    ],
+    "suite": null,
+    "recent_share": 5
+  },
+  {
     "id": "egoschema",
     "name": "EgoSchema",
     "lab_count": 6,
@@ -2476,7 +2507,7 @@
       "qwen"
     ],
     "first_seen": "2023-08-22",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-10",
     "labs_by_year": {
       "2023": 3,
       "2024": 3,
@@ -2495,7 +2526,7 @@
       "2026-Q1": 2,
       "2026-Q2": 2,
       "2026-Q3": 2,
-      "2026-Q4": 1
+      "2026-Q4": 2
     },
     "categories": [
       "speech"
@@ -2971,6 +3002,41 @@
     ],
     "suite": "refcoco",
     "recent_share": 1
+  },
+  {
+    "id": "ruler",
+    "name": "RULER",
+    "lab_count": 6,
+    "labs": [
+      "google",
+      "meta",
+      "moonshot",
+      "qwen",
+      "upstage",
+      "zai"
+    ],
+    "first_seen": "2024-11-15",
+    "last_seen": "2026-12-08",
+    "labs_by_year": {
+      "2024": 1,
+      "2025": 5,
+      "2026": 4
+    },
+    "labs_by_quarter": {
+      "2024-Q4": 1,
+      "2025-Q1": 3,
+      "2025-Q2": 1,
+      "2025-Q3": 2,
+      "2025-Q4": 3,
+      "2026-Q1": 1,
+      "2026-Q3": 2,
+      "2026-Q4": 1
+    },
+    "categories": [
+      "longctx"
+    ],
+    "suite": "ruler",
+    "recent_share": 2
   },
   {
     "id": "screenspotpro",
@@ -3717,34 +3783,6 @@
     "recent_share": 9
   },
   {
-    "id": "deepswe",
-    "name": "DeepSWE",
-    "lab_count": 5,
-    "labs": [
-      "deepseek",
-      "meta",
-      "moonshot",
-      "qwen",
-      "zai"
-    ],
-    "first_seen": "2026-06-16",
-    "last_seen": "2026-12-04",
-    "labs_by_year": {
-      "2026": 5
-    },
-    "labs_by_quarter": {
-      "2026-Q2": 1,
-      "2026-Q3": 3,
-      "2026-Q4": 2
-    },
-    "categories": [
-      "coding",
-      "agentic"
-    ],
-    "suite": null,
-    "recent_share": 5
-  },
-  {
     "id": "erqa",
     "name": "ERQA",
     "lab_count": 5,
@@ -3976,7 +4014,7 @@
       "xiaomi"
     ],
     "first_seen": "2026-07-09",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-08",
     "labs_by_year": {
       "2026": 5
     },
@@ -4293,39 +4331,6 @@
     "recent_share": 1
   },
   {
-    "id": "ruler",
-    "name": "RULER",
-    "lab_count": 5,
-    "labs": [
-      "google",
-      "meta",
-      "moonshot",
-      "qwen",
-      "zai"
-    ],
-    "first_seen": "2024-11-15",
-    "last_seen": "2026-08-31",
-    "labs_by_year": {
-      "2024": 1,
-      "2025": 5,
-      "2026": 3
-    },
-    "labs_by_quarter": {
-      "2024-Q4": 1,
-      "2025-Q1": 3,
-      "2025-Q2": 1,
-      "2025-Q3": 2,
-      "2025-Q4": 3,
-      "2026-Q1": 1,
-      "2026-Q3": 2
-    },
-    "categories": [
-      "longctx"
-    ],
-    "suite": "ruler",
-    "recent_share": 2
-  },
-  {
     "id": "scicode",
     "name": "SciCode",
     "lab_count": 5,
@@ -4355,6 +4360,33 @@
     ],
     "suite": null,
     "recent_share": 6
+  },
+  {
+    "id": "secbenchpro",
+    "name": "SEC-Bench Pro",
+    "lab_count": 5,
+    "labs": [
+      "deepseek",
+      "google",
+      "openai",
+      "upstage",
+      "xiaomi"
+    ],
+    "first_seen": "2026-06-26",
+    "last_seen": "2026-12-08",
+    "labs_by_year": {
+      "2026": 5
+    },
+    "labs_by_quarter": {
+      "2026-Q2": 1,
+      "2026-Q3": 2,
+      "2026-Q4": 4
+    },
+    "categories": [
+      "other"
+    ],
+    "suite": null,
+    "recent_share": 2
   },
   {
     "id": "supergpqa",
@@ -4749,7 +4781,7 @@
       "upstage"
     ],
     "first_seen": "2026-10-01",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-08",
     "labs_by_year": {
       "2026": 4
     },
@@ -5034,6 +5066,33 @@
     ],
     "suite": "healthbench",
     "recent_share": 4
+  },
+  {
+    "id": "hlewithtools",
+    "name": "HLE w/ tools",
+    "lab_count": 4,
+    "labs": [
+      "deepseek",
+      "qwen",
+      "upstage",
+      "zai"
+    ],
+    "first_seen": "2026-01-23",
+    "last_seen": "2026-12-08",
+    "labs_by_year": {
+      "2026": 4
+    },
+    "labs_by_quarter": {
+      "2026-Q1": 1,
+      "2026-Q2": 2,
+      "2026-Q3": 3,
+      "2026-Q4": 1
+    },
+    "categories": [
+      "knowledge"
+    ],
+    "suite": null,
+    "recent_share": 3
   },
   {
     "id": "ifbench",
@@ -5472,7 +5531,7 @@
       "zai"
     ],
     "first_seen": "2026-04-02",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-08",
     "labs_by_year": {
       "2026": 4
     },
@@ -5582,32 +5641,6 @@
     ],
     "suite": null,
     "recent_share": 0
-  },
-  {
-    "id": "secbenchpro",
-    "name": "SEC-Bench Pro",
-    "lab_count": 4,
-    "labs": [
-      "deepseek",
-      "google",
-      "openai",
-      "xiaomi"
-    ],
-    "first_seen": "2026-06-26",
-    "last_seen": "2026-11-23",
-    "labs_by_year": {
-      "2026": 4
-    },
-    "labs_by_quarter": {
-      "2026-Q2": 1,
-      "2026-Q3": 2,
-      "2026-Q4": 3
-    },
-    "categories": [
-      "other"
-    ],
-    "suite": null,
-    "recent_share": 2
   },
   {
     "id": "seed",
@@ -6982,29 +7015,28 @@
     "recent_share": 5
   },
   {
-    "id": "hlewithtools",
-    "name": "HLE w/ tools",
+    "id": "hlediamond",
+    "name": "HLE-Diamond",
     "lab_count": 3,
     "labs": [
-      "deepseek",
-      "qwen",
-      "zai"
+      "google",
+      "moonshot",
+      "upstage"
     ],
-    "first_seen": "2026-01-23",
-    "last_seen": "2026-09-17",
+    "first_seen": "2026-10-24",
+    "last_seen": "2026-12-08",
     "labs_by_year": {
       "2026": 3
     },
     "labs_by_quarter": {
-      "2026-Q1": 1,
-      "2026-Q2": 2,
-      "2026-Q3": 3
+      "2026-Q4": 3
     },
     "categories": [
-      "knowledge"
+      "knowledge",
+      "reasoning"
     ],
     "suite": null,
-    "recent_share": 3
+    "recent_share": 0
   },
   {
     "id": "humanevalfim",
@@ -8199,6 +8231,30 @@
     "recent_share": 0
   },
   {
+    "id": "terminalbench41",
+    "name": "Terminal-Bench 4.1",
+    "lab_count": 3,
+    "labs": [
+      "google",
+      "qwen",
+      "upstage"
+    ],
+    "first_seen": "2026-11-12",
+    "last_seen": "2026-12-08",
+    "labs_by_year": {
+      "2026": 3
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 3
+    },
+    "categories": [
+      "agentic",
+      "coding"
+    ],
+    "suite": "terminal-bench",
+    "recent_share": 0
+  },
+  {
     "id": "textarena",
     "name": "Text Arena",
     "lab_count": 3,
@@ -8519,6 +8575,29 @@
     "recent_share": 0
   },
   {
+    "id": "3dcodebench",
+    "name": "3DCodeBench",
+    "lab_count": 2,
+    "labs": [
+      "upstage",
+      "xai"
+    ],
+    "first_seen": "2026-07-14",
+    "last_seen": "2026-12-08",
+    "labs_by_year": {
+      "2026": 2
+    },
+    "labs_by_quarter": {
+      "2026-Q3": 1,
+      "2026-Q4": 1
+    },
+    "categories": [
+      "coding"
+    ],
+    "suite": null,
+    "recent_share": 1
+  },
+  {
     "id": "activitynetqa",
     "name": "ActivityNet-QA",
     "lab_count": 2,
@@ -8709,13 +8788,13 @@
       "qwen"
     ],
     "first_seen": "2026-09-14",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-09",
     "labs_by_year": {
       "2026": 2
     },
     "labs_by_quarter": {
       "2026-Q3": 1,
-      "2026-Q4": 1
+      "2026-Q4": 2
     },
     "categories": [
       "speech"
@@ -8867,6 +8946,52 @@
     ],
     "suite": null,
     "recent_share": 0
+  },
+  {
+    "id": "ami",
+    "name": "AMI",
+    "lab_count": 2,
+    "labs": [
+      "qwen",
+      "xiaomi"
+    ],
+    "first_seen": "2026-04-23",
+    "last_seen": "2026-12-09",
+    "labs_by_year": {
+      "2026": 2
+    },
+    "labs_by_quarter": {
+      "2026-Q2": 1,
+      "2026-Q4": 1
+    },
+    "categories": [
+      "other"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
+    "id": "amisdm",
+    "name": "AMI-SDM",
+    "lab_count": 2,
+    "labs": [
+      "mistral",
+      "qwen"
+    ],
+    "first_seen": "2026-02-04",
+    "last_seen": "2026-12-09",
+    "labs_by_year": {
+      "2026": 2
+    },
+    "labs_by_quarter": {
+      "2026-Q1": 1,
+      "2026-Q4": 2
+    },
+    "categories": [
+      "other"
+    ],
+    "suite": null,
+    "recent_share": 1
   },
   {
     "id": "androidcontrol",
@@ -10714,29 +10839,6 @@
     ],
     "suite": "graphwalks",
     "recent_share": 1
-  },
-  {
-    "id": "hlediamond",
-    "name": "HLE-Diamond",
-    "lab_count": 2,
-    "labs": [
-      "google",
-      "moonshot"
-    ],
-    "first_seen": "2026-10-24",
-    "last_seen": "2026-11-18",
-    "labs_by_year": {
-      "2026": 2
-    },
-    "labs_by_quarter": {
-      "2026-Q4": 2
-    },
-    "categories": [
-      "knowledge",
-      "reasoning"
-    ],
-    "suite": null,
-    "recent_share": 0
   },
   {
     "id": "hleverified",
@@ -13907,7 +14009,7 @@
       "upstage"
     ],
     "first_seen": "2026-07-16",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-08",
     "labs_by_year": {
       "2026": 2
     },
@@ -14162,29 +14264,6 @@
       "other"
     ],
     "suite": null,
-    "recent_share": 0
-  },
-  {
-    "id": "terminalbench41",
-    "name": "Terminal-Bench 4.1",
-    "lab_count": 2,
-    "labs": [
-      "google",
-      "qwen"
-    ],
-    "first_seen": "2026-11-12",
-    "last_seen": "2026-12-04",
-    "labs_by_year": {
-      "2026": 2
-    },
-    "labs_by_quarter": {
-      "2026-Q4": 2
-    },
-    "categories": [
-      "agentic",
-      "coding"
-    ],
-    "suite": "terminal-bench",
     "recent_share": 0
   },
   {
@@ -15260,27 +15339,6 @@
     },
     "categories": [
       "agentic"
-    ],
-    "suite": null,
-    "recent_share": 1
-  },
-  {
-    "id": "3dcodebench",
-    "name": "3DCodeBench",
-    "lab_count": 1,
-    "labs": [
-      "xai"
-    ],
-    "first_seen": "2026-07-14",
-    "last_seen": "2026-08-12",
-    "labs_by_year": {
-      "2026": 1
-    },
-    "labs_by_quarter": {
-      "2026-Q3": 1
-    },
-    "categories": [
-      "other"
     ],
     "suite": null,
     "recent_share": 1
@@ -16425,6 +16483,27 @@
     "recent_share": 0
   },
   {
+    "id": "ale11textonly",
+    "name": "ALE v1.1 (text-only)",
+    "lab_count": 1,
+    "labs": [
+      "upstage"
+    ],
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "agentic"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
     "id": "alfred",
     "name": "ALFRED",
     "lab_count": 1,
@@ -16614,51 +16693,8 @@
     "recent_share": 0
   },
   {
-    "id": "ami",
-    "name": "AMI",
-    "lab_count": 1,
-    "labs": [
-      "xiaomi"
-    ],
-    "first_seen": "2026-04-23",
-    "last_seen": "2026-04-23",
-    "labs_by_year": {
-      "2026": 1
-    },
-    "labs_by_quarter": {
-      "2026-Q2": 1
-    },
-    "categories": [
-      "other"
-    ],
-    "suite": null,
-    "recent_share": 0
-  },
-  {
     "id": "amiihm",
     "name": "AMI-IHM",
-    "lab_count": 1,
-    "labs": [
-      "mistral"
-    ],
-    "first_seen": "2026-02-04",
-    "last_seen": "2026-12-01",
-    "labs_by_year": {
-      "2026": 1
-    },
-    "labs_by_quarter": {
-      "2026-Q1": 1,
-      "2026-Q4": 1
-    },
-    "categories": [
-      "other"
-    ],
-    "suite": null,
-    "recent_share": 1
-  },
-  {
-    "id": "amisdm",
-    "name": "AMI-SDM",
     "lab_count": 1,
     "labs": [
       "mistral"
@@ -18848,6 +18884,28 @@
     },
     "categories": [
       "science",
+      "other"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
+    "id": "benchcadedit",
+    "name": "Bench CAD (Edit)",
+    "lab_count": 1,
+    "labs": [
+      "upstage"
+    ],
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "coding",
       "other"
     ],
     "suite": null,
@@ -22533,6 +22591,28 @@
     },
     "categories": [
       "other"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
+    "id": "critpt2hardsubsetaa",
+    "name": "CritPt v2 (Hard Subset, AA)",
+    "lab_count": 1,
+    "labs": [
+      "upstage"
+    ],
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "science",
+      "reasoning"
     ],
     "suite": null,
     "recent_share": 0
@@ -26747,6 +26827,27 @@
     "recent_share": 0
   },
   {
+    "id": "frontierscienceolympiad",
+    "name": "FrontierScience-Olympiad",
+    "lab_count": 1,
+    "labs": [
+      "upstage"
+    ],
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "science"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
     "id": "frontiersweimpl",
     "name": "FrontierSWE (Impl.)",
     "lab_count": 1,
@@ -27046,6 +27147,27 @@
     "recent_share": 0
   },
   {
+    "id": "gdpvalelo",
+    "name": "GDPval (Elo)",
+    "lab_count": 1,
+    "labs": [
+      "upstage"
+    ],
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "agentic"
+    ],
+    "suite": "gdpval",
+    "recent_share": 0
+  },
+  {
     "id": "geckonum",
     "name": "GeckoNum",
     "lab_count": 1,
@@ -27321,6 +27443,27 @@
     ],
     "suite": null,
     "recent_share": 1
+  },
+  {
+    "id": "generalaudiounderstanding",
+    "name": "General Audio Understanding",
+    "lab_count": 1,
+    "labs": [
+      "qwen"
+    ],
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "speech"
+    ],
+    "suite": null,
+    "recent_share": 0
   },
   {
     "id": "geneturing",
@@ -31534,13 +31677,14 @@
       "upstage"
     ],
     "first_seen": "2026-01-11",
-    "last_seen": "2026-07-22",
+    "last_seen": "2026-12-08",
     "labs_by_year": {
       "2026": 1
     },
     "labs_by_quarter": {
       "2026-Q1": 1,
-      "2026-Q3": 1
+      "2026-Q3": 1,
+      "2026-Q4": 1
     },
     "categories": [
       "knowledge"
@@ -31556,7 +31700,7 @@
       "upstage"
     ],
     "first_seen": "2024-12-05",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-08",
     "labs_by_year": {
       "2024": 1,
       "2026": 1
@@ -31608,6 +31752,27 @@
     },
     "labs_by_quarter": {
       "2026-Q3": 1
+    },
+    "categories": [
+      "coding"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
+    "id": "kernelbenchl2",
+    "name": "Kernel Bench (L2)",
+    "lab_count": 1,
+    "labs": [
+      "upstage"
+    ],
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
     },
     "categories": [
       "coding"
@@ -31911,13 +32076,14 @@
       "upstage"
     ],
     "first_seen": "2026-01-11",
-    "last_seen": "2026-08-11",
+    "last_seen": "2026-12-08",
     "labs_by_year": {
       "2026": 1
     },
     "labs_by_quarter": {
       "2026-Q1": 1,
-      "2026-Q3": 1
+      "2026-Q3": 1,
+      "2026-Q4": 1
     },
     "categories": [
       "other"
@@ -32124,7 +32290,7 @@
       "upstage"
     ],
     "first_seen": "2026-07-22",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-08",
     "labs_by_year": {
       "2026": 1
     },
@@ -32298,7 +32464,7 @@
       "upstage"
     ],
     "first_seen": "2024-12-05",
-    "last_seen": "2026-08-11",
+    "last_seen": "2026-12-08",
     "labs_by_year": {
       "2024": 1,
       "2026": 1
@@ -32306,7 +32472,8 @@
     "labs_by_quarter": {
       "2024-Q4": 1,
       "2026-Q1": 1,
-      "2026-Q3": 1
+      "2026-Q3": 1,
+      "2026-Q4": 1
     },
     "categories": [
       "science"
@@ -34893,6 +35060,27 @@
       "other"
     ],
     "suite": "medxpertqa",
+    "recent_share": 0
+  },
+  {
+    "id": "meetingspeakerdiarization",
+    "name": "Meeting Speaker Diarization",
+    "lab_count": 1,
+    "labs": [
+      "qwen"
+    ],
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "speech"
+    ],
+    "suite": null,
     "recent_share": 0
   },
   {
@@ -45108,6 +45296,27 @@
     "recent_share": 1
   },
   {
+    "id": "simplevoicequeriessvq",
+    "name": "Simple Voice Queries (SVQ)",
+    "lab_count": 1,
+    "labs": [
+      "google"
+    ],
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "speech"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
     "id": "simpst",
     "name": "SimpST",
     "lab_count": 1,
@@ -45391,6 +45600,27 @@
     "recent_share": 0
   },
   {
+    "id": "soundeffectsandmusicunderstanding",
+    "name": "Sound Effects and Music Understanding",
+    "lab_count": 1,
+    "labs": [
+      "qwen"
+    ],
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "speech"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
     "id": "spacexaimtseval",
     "name": "SpaceXAI MTS Eval",
     "lab_count": 1,
@@ -45453,6 +45683,27 @@
     },
     "categories": [
       "vision"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
+    "id": "speechandspeakerattributeidentification",
+    "name": "Speech and Speaker Attribute Identification",
+    "lab_count": 1,
+    "labs": [
+      "qwen"
+    ],
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "speech"
     ],
     "suite": null,
     "recent_share": 0
@@ -45593,12 +45844,13 @@
       "qwen"
     ],
     "first_seen": "2026-09-14",
-    "last_seen": "2026-09-22",
+    "last_seen": "2026-12-09",
     "labs_by_year": {
       "2026": 1
     },
     "labs_by_quarter": {
-      "2026-Q3": 1
+      "2026-Q3": 1,
+      "2026-Q4": 1
     },
     "categories": [
       "other"
@@ -46120,6 +46372,28 @@
     ],
     "suite": null,
     "recent_share": 1
+  },
+  {
+    "id": "swebench2prohard",
+    "name": "SWE Bench V2 Pro hard",
+    "lab_count": 1,
+    "labs": [
+      "upstage"
+    ],
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "coding",
+      "agentic"
+    ],
+    "suite": "swe-bench",
+    "recent_share": 0
   },
   {
     "id": "swebenchagentlessrepair",
@@ -49261,12 +49535,13 @@
       "google"
     ],
     "first_seen": "2026-09-23",
-    "last_seen": "2026-09-23",
+    "last_seen": "2026-12-10",
     "labs_by_year": {
       "2026": 1
     },
     "labs_by_quarter": {
-      "2026-Q3": 1
+      "2026-Q3": 1,
+      "2026-Q4": 1
     },
     "categories": [
       "speech"

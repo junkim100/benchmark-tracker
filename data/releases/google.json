@@ -5128,5 +5128,105 @@
       ],
       "source": "reported"
     }
+  },
+  {
+    "id": "google-nano-banana-3-2026-12-08",
+    "lab": "google",
+    "model": "Nano Banana 3",
+    "date": "2026-12-08",
+    "kind": "model_release",
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "benchmarks_raw": [],
+    "modality": {
+      "classes": [
+        "image"
+      ],
+      "source": "reported"
+    }
+  },
+  {
+    "id": "google-nano-banana-3-2026-12-08",
+    "lab": "google",
+    "model": "Nano Banana 3",
+    "date": "2026-12-08",
+    "kind": "system_card",
+    "title": "Nano Banana 3 - Model Card",
+    "source_url": "https://deepmind.google/models/model-cards/nano-banana-3/",
+    "benchmarks_raw": [
+      "Visual Design",
+      "Color Control",
+      "Font Control",
+      "World Knowledge",
+      "Text Rendering",
+      "Transparency",
+      "Agentic Thinking",
+      "Layered SVG",
+      "Character Consistency",
+      "Mask/Ink-Based Editing",
+      "Layer Decomposition",
+      "Product Consistency",
+      "Stylization",
+      "Precise Edit"
+    ],
+    "modality": {
+      "classes": [
+        "image"
+      ],
+      "source": "reported"
+    }
+  },
+  {
+    "id": "google-gemini-transcribe-1-gemini-transcribe-live-1-2026-12-10",
+    "lab": "google",
+    "model": "Gemini Transcribe 1 & Gemini Transcribe Live 1",
+    "date": "2026-12-10",
+    "kind": "model_release",
+    "title": "Accurate, robust transcription for real-world audio",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "benchmarks_raw": [
+      "Voice Arena",
+      "Artificial Analysis",
+      "Simple Voice Queries (SVQ)",
+      "FLEURS"
+    ],
+    "modality": {
+      "classes": [
+        "speech"
+      ],
+      "source": "reported"
+    }
+  },
+  {
+    "id": "google-gemini-transcribe-1-gemini-transcribe-live-1-2026-12-10",
+    "lab": "google",
+    "model": "Gemini Transcribe 1 & Gemini Transcribe Live 1",
+    "date": "2026-12-10",
+    "kind": "system_card",
+    "title": "Gemini Transcribe 1 & Gemini Transcribe Live 1 - Model Card",
+    "source_url": "https://deepmind.google/models/model-cards/gemini-transcribe-1/",
+    "benchmarks_raw": [],
+    "modality": {
+      "classes": [
+        "speech"
+      ],
+      "source": "reported"
+    }
+  },
+  {
+    "id": "google-alphafold-kinome-2026-12-10",
+    "lab": "google",
+    "model": "AlphaFold Kinome",
+    "date": "2026-12-10",
+    "kind": "model_release",
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "benchmarks_raw": [],
+    "modality": {
+      "classes": [
+        "other"
+      ],
+      "source": "reported"
+    }
   }
 ]
