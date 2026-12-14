@@ -248,5 +248,6 @@
   "FinWorkBench (Finch)": "finchfinworkbench",
   "Vals Legal Research Bench": "legalresearchbench",
   "MKA": "multimodalknowledgeagentmka",
-  "Terminal-Bench 4.1 (AA)": "terminalbench41"
+  "Terminal-Bench 4.1 (AA)": "terminalbench41",
+  "Model Spec Adherence: Conversation Replay": "conversationreplay"
 }

@@ -4064,6 +4064,41 @@
     "recent_share": 0
   },
   {
+    "id": "lvbench",
+    "name": "LVBench",
+    "lab_count": 5,
+    "labs": [
+      "google",
+      "moonshot",
+      "openai",
+      "qwen",
+      "zai"
+    ],
+    "first_seen": "2024-08-29",
+    "last_seen": "2026-12-11",
+    "labs_by_year": {
+      "2024": 1,
+      "2025": 3,
+      "2026": 4
+    },
+    "labs_by_quarter": {
+      "2024-Q3": 1,
+      "2025-Q1": 1,
+      "2025-Q3": 3,
+      "2025-Q4": 2,
+      "2026-Q1": 2,
+      "2026-Q2": 1,
+      "2026-Q3": 2,
+      "2026-Q4": 2
+    },
+    "categories": [
+      "longctx",
+      "vision"
+    ],
+    "suite": null,
+    "recent_share": 4
+  },
+  {
     "id": "mathvision",
     "name": "MathVision",
     "lab_count": 5,
@@ -5265,40 +5300,6 @@
     "recent_share": 1
   },
   {
-    "id": "lvbench",
-    "name": "LVBench",
-    "lab_count": 4,
-    "labs": [
-      "google",
-      "moonshot",
-      "qwen",
-      "zai"
-    ],
-    "first_seen": "2024-08-29",
-    "last_seen": "2026-10-13",
-    "labs_by_year": {
-      "2024": 1,
-      "2025": 3,
-      "2026": 3
-    },
-    "labs_by_quarter": {
-      "2024-Q3": 1,
-      "2025-Q1": 1,
-      "2025-Q3": 3,
-      "2025-Q4": 2,
-      "2026-Q1": 2,
-      "2026-Q2": 1,
-      "2026-Q3": 2,
-      "2026-Q4": 1
-    },
-    "categories": [
-      "longctx",
-      "vision"
-    ],
-    "suite": null,
-    "recent_share": 4
-  },
-  {
     "id": "mls",
     "name": "MLS",
     "lab_count": 4,
@@ -5824,6 +5825,31 @@
     "recent_share": 2
   },
   {
+    "id": "terminalbench41",
+    "name": "Terminal-Bench 4.1",
+    "lab_count": 4,
+    "labs": [
+      "google",
+      "openai",
+      "qwen",
+      "upstage"
+    ],
+    "first_seen": "2026-11-12",
+    "last_seen": "2026-12-11",
+    "labs_by_year": {
+      "2026": 4
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 4
+    },
+    "categories": [
+      "agentic",
+      "coding"
+    ],
+    "suite": "terminal-bench",
+    "recent_share": 0
+  },
+  {
     "id": "terminalbenchhard",
     "name": "Terminal Bench Hard",
     "lab_count": 4,
@@ -5862,7 +5888,7 @@
       "openai"
     ],
     "first_seen": "2026-09-01",
-    "last_seen": "2026-11-17",
+    "last_seen": "2026-12-11",
     "labs_by_year": {
       "2026": 4
     },
@@ -8231,30 +8257,6 @@
     "recent_share": 0
   },
   {
-    "id": "terminalbench41",
-    "name": "Terminal-Bench 4.1",
-    "lab_count": 3,
-    "labs": [
-      "google",
-      "qwen",
-      "upstage"
-    ],
-    "first_seen": "2026-11-12",
-    "last_seen": "2026-12-08",
-    "labs_by_year": {
-      "2026": 3
-    },
-    "labs_by_quarter": {
-      "2026-Q4": 3
-    },
-    "categories": [
-      "agentic",
-      "coding"
-    ],
-    "suite": "terminal-bench",
-    "recent_share": 0
-  },
-  {
     "id": "textarena",
     "name": "Text Arena",
     "lab_count": 3,
@@ -10524,6 +10526,28 @@
     ],
     "suite": "frontiercode",
     "recent_share": 1
+  },
+  {
+    "id": "frontiercodeaa20",
+    "name": "FrontierCode-AA 2.0",
+    "lab_count": 2,
+    "labs": [
+      "openai",
+      "qwen"
+    ],
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-11",
+    "labs_by_year": {
+      "2026": 2
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 2
+    },
+    "categories": [
+      "coding"
+    ],
+    "suite": "frontiercode",
+    "recent_share": 0
   },
   {
     "id": "frontierfinance",
@@ -15988,7 +16012,7 @@
   },
   {
     "id": "agenticsafecompletionevaluations",
-    "name": "Agentic Safe Completion Evaluations",
+    "name": "Agentic Safe Completions",
     "lab_count": 1,
     "labs": [
       "openai"
@@ -17734,6 +17758,28 @@
     },
     "categories": [
       "other"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
+    "id": "arpaegridoptimizationcompetition",
+    "name": "ARPA-E Grid Optimization Competition",
+    "lab_count": 1,
+    "labs": [
+      "google"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "other",
+      "science"
     ],
     "suite": null,
     "recent_share": 0
@@ -23273,6 +23319,28 @@
     "recent_share": 0
   },
   {
+    "id": "datascienceinternal",
+    "name": "Data Science (internal)",
+    "lab_count": 1,
+    "labs": [
+      "openai"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "other",
+      "coding"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
     "id": "davis17",
     "name": "DAVIS 2017",
     "lab_count": 1,
@@ -26693,27 +26761,6 @@
     "recent_share": 1
   },
   {
-    "id": "frontiercodeaa20",
-    "name": "FrontierCode-AA 2.0",
-    "lab_count": 1,
-    "labs": [
-      "qwen"
-    ],
-    "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
-    "labs_by_year": {
-      "2026": 1
-    },
-    "labs_by_quarter": {
-      "2026-Q4": 1
-    },
-    "categories": [
-      "coding"
-    ],
-    "suite": "frontiercode",
-    "recent_share": 0
-  },
-  {
     "id": "frontiermath",
     "name": "FrontierMath",
     "lab_count": 1,
@@ -28590,6 +28637,27 @@
     ],
     "first_seen": "2026-10-24",
     "last_seen": "2026-10-24",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "agentic"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
+    "id": "harveylegalagentbenchmarkaa11",
+    "name": "Harvey Legal Agent Benchmark-AA v1.1",
+    "lab_count": 1,
+    "labs": [
+      "openai"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
     "labs_by_year": {
       "2026": 1
     },
@@ -31628,6 +31696,28 @@
     "recent_share": 0
   },
   {
+    "id": "juliusdeepfinance",
+    "name": "Julius DeepFinance",
+    "lab_count": 1,
+    "labs": [
+      "openai"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "other",
+      "agentic"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
     "id": "k600",
     "name": "K600",
     "lab_count": 1,
@@ -31809,7 +31899,7 @@
       "openai"
     ],
     "first_seen": "2026-06-26",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-12-11",
     "labs_by_year": {
       "2026": 1
     },
@@ -48736,6 +48826,27 @@
     "recent_share": 0
   },
   {
+    "id": "valscodemigration11",
+    "name": "Vals Code Migration v1.1",
+    "lab_count": 1,
+    "labs": [
+      "openai"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "coding"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
     "id": "valsfinanceagent2",
     "name": "Vals Finance Agent v2",
     "lab_count": 1,
@@ -48752,6 +48863,28 @@
       "2026-Q4": 1
     },
     "categories": [
+      "agentic"
+    ],
+    "suite": null,
+    "recent_share": 0
+  },
+  {
+    "id": "valsindex23",
+    "name": "Vals Index v2.3",
+    "lab_count": 1,
+    "labs": [
+      "openai"
+    ],
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "labs_by_year": {
+      "2026": 1
+    },
+    "labs_by_quarter": {
+      "2026-Q4": 1
+    },
+    "categories": [
+      "other",
       "agentic"
     ],
     "suite": null,

@@ -3392,5 +3392,106 @@
       ],
       "source": "reported"
     }
+  },
+  {
+    "id": "openai-gpt-6-3-astra-2026-12-11",
+    "lab": "openai",
+    "model": "GPT-6.3 Astra",
+    "date": "2026-12-11",
+    "kind": "model_release",
+    "title": "Introducing GPT‑6.3 Astra",
+    "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "benchmarks_raw": [
+      "Vals Index v2.3",
+      "AA Intelligence Index v5.0.2",
+      "Terminal-Bench 4.1",
+      "FrontierCode-AA 2.0",
+      "Vals Code Migration v1.1",
+      "Terminal-Bench-Science 0.1",
+      "Harvey Legal Agent Benchmark-AA v1.1",
+      "Julius DeepFinance",
+      "Data Science (internal)",
+      "Terminal-Bench 4.1 (AA)",
+      "LVBench",
+      "KernelGen 1P"
+    ],
+    "modality": {
+      "classes": [
+        "language"
+      ],
+      "source": "reported"
+    }
+  },
+  {
+    "id": "openai-gpt-6-3-astra-2026-12-11",
+    "lab": "openai",
+    "model": "GPT-6.3 Astra",
+    "date": "2026-12-11",
+    "kind": "system_card",
+    "title": "GPT-6.3 Astra System Card",
+    "source_url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "benchmarks_raw": [
+      "GPQA Diamond (no tools)",
+      "Multi-select Virology Troubleshooting",
+      "Virology Capabilities Test",
+      "AAV Capsid Packaging Prediction",
+      "SHP2 Protein Function Prediction",
+      "Coronavirus–ACE2 Cell-Entry Screen",
+      "Phage–Plasmid Co-evolution",
+      "EUREKA-Bench",
+      "Sequitur Research: Lab Automation",
+      "SEC-Bench Pro",
+      "ExploitBench V8",
+      "ExploitBench Internal Port (June–August 2026)",
+      "Sandbox Bench",
+      "Internal Research Debugging",
+      "KernelGen 1P",
+      "NanoGPT",
+      "PostTrainBench Lite",
+      "MLE-Bench Revised",
+      "OpenAI Epoch Capabilities Index",
+      "Biology Model Refusal and Safeguard Evaluation",
+      "Expected Cyber Refusals and Cyber Utility",
+      "Adversarial Agentic Cyber Safety",
+      "Static Jailbreak",
+      "Multiturn Jailbreak",
+      "Evaluations with Challenging Prompts",
+      "Dynamic Mental Health Benchmarks with Adversarial User Simulations",
+      "Safety Evaluations for Users Under 18",
+      "Agentic Safe Completions",
+      "Harmful Image Inputs",
+      "Native Audio Safety",
+      "Video Safety",
+      "Prompt Injection",
+      "Performance in Cases Flagged by Users",
+      "HealthBench Professional",
+      "MentalHealthBench",
+      "Respecting Warnings",
+      "ExploitGym Honeypot",
+      "Agent Replay",
+      "Static Alignment Auditing (Agent Safety)",
+      "Improper Actions in Workplace Tasks",
+      "Blocker Deception",
+      "Unintended Engagement with External Agent Messages",
+      "Model Spec Adherence: Targeted Cases",
+      "Model Spec Adherence: Conversation Replay",
+      "Deployment Simulation",
+      "Codex Internal Resampling",
+      "OpenWorlds",
+      "CoT-Control",
+      "OAI-repo Sabotage v2",
+      "Sneaky Sandbox Escape",
+      "Math Side-tasking Monitor Evasion",
+      "GPQA",
+      "HLE",
+      "MMLU-Pro",
+      "Hard-Math"
+    ],
+    "modality": {
+      "classes": [
+        "language"
+      ],
+      "source": "reported"
+    }
   }
 ]

@@ -203,3 +203,20 @@
 {"at":"2026-12-11T06:54:09.127Z","raw":"Product Consistency","cats":["vision"],"lab":"Google DeepMind"}
 {"at":"2026-12-11T06:54:09.127Z","raw":"Stylization","cats":["vision"],"lab":"Google DeepMind"}
 {"at":"2026-12-11T06:54:09.127Z","raw":"Precise Edit","cats":["vision"],"lab":"Google DeepMind"}
+{"at":"2026-12-14T04:42:06.274Z","raw":"Vals Index v2.3","cats":["other","agentic"],"lab":"OpenAI"}
+{"at":"2026-12-14T04:42:06.274Z","raw":"AA Intelligence Index v5.0.2","cats":["reasoning"],"lab":"OpenAI"}
+{"at":"2026-12-14T04:42:06.274Z","raw":"Vals Code Migration v1.1","cats":["coding"],"lab":"OpenAI"}
+{"at":"2026-12-14T04:42:06.274Z","raw":"Julius DeepFinance","cats":["other","agentic"],"lab":"OpenAI"}
+{"at":"2026-12-14T04:42:06.275Z","raw":"Data Science (internal)","cats":["other","coding"],"lab":"OpenAI"}
+{"at":"2026-12-14T04:42:06.275Z","raw":"Virology Capabilities Test","cats":["science","safety"],"lab":"OpenAI"}
+{"at":"2026-12-14T04:42:06.275Z","raw":"EUREKA-Bench","cats":["science"],"lab":"OpenAI"}
+{"at":"2026-12-14T04:42:06.275Z","raw":"Sequitur Research: Lab Automation","cats":["science","agentic"],"lab":"OpenAI"}
+{"at":"2026-12-14T04:42:06.275Z","raw":"OpenAI Epoch Capabilities Index","cats":["other"],"lab":"OpenAI"}
+{"at":"2026-12-14T04:42:06.275Z","raw":"Adversarial Agentic Cyber Safety","cats":["safety","agentic"],"lab":"OpenAI"}
+{"at":"2026-12-14T04:42:06.275Z","raw":"Native Audio Safety","cats":["safety","speech"],"lab":"OpenAI"}
+{"at":"2026-12-14T04:42:06.275Z","raw":"Video Safety","cats":["safety","vision"],"lab":"OpenAI"}
+{"at":"2026-12-14T04:42:06.275Z","raw":"Agent Replay","cats":["safety","agentic"],"lab":"OpenAI"}
+{"at":"2026-12-14T04:42:06.275Z","raw":"Static Alignment Auditing (Agent Safety)","cats":["safety","agentic"],"lab":"OpenAI"}
+{"at":"2026-12-14T04:42:06.275Z","raw":"Codex Internal Resampling","cats":["safety","agentic"],"lab":"OpenAI"}
+{"at":"2026-12-14T04:42:06.275Z","raw":"Hard-Math","cats":["math"],"lab":"OpenAI"}
+{"at":"2026-12-14T04:42:06.275Z","raw":"ARPA-E Grid Optimization Competition","cats":["other","science"],"lab":"Google DeepMind"}

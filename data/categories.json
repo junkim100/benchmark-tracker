@@ -791,6 +791,69 @@
     ],
     "preciseedit": [
       "vision"
+    ],
+    "valsindex23": [
+      "other",
+      "agentic"
+    ],
+    "aaintelligenceindex502": [
+      "reasoning"
+    ],
+    "valscodemigration11": [
+      "coding"
+    ],
+    "juliusdeepfinance": [
+      "other",
+      "agentic"
+    ],
+    "datascienceinternal": [
+      "other",
+      "coding"
+    ],
+    "virologycapabilitiestest": [
+      "science",
+      "safety"
+    ],
+    "eurekabench": [
+      "science"
+    ],
+    "sequiturresearchlabautomation": [
+      "science",
+      "agentic"
+    ],
+    "openaiepochcapabilitiesindex": [
+      "other"
+    ],
+    "adversarialagenticcybersafety": [
+      "safety",
+      "agentic"
+    ],
+    "nativeaudiosafety": [
+      "safety",
+      "speech"
+    ],
+    "videosafety": [
+      "safety",
+      "vision"
+    ],
+    "agentreplay": [
+      "safety",
+      "agentic"
+    ],
+    "staticalignmentauditingagentsafety": [
+      "safety",
+      "agentic"
+    ],
+    "codexinternalresampling": [
+      "safety",
+      "agentic"
+    ],
+    "hardmath": [
+      "math"
+    ],
+    "arpaegridoptimizationcompetition": [
+      "other",
+      "science"
     ]
   }
 }

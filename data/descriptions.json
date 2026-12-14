@@ -909,6 +909,12 @@
     "source": "researched",
     "checked": "2026-09-22"
   },
+  "arpaegridoptimizationcompetition": {
+    "text": "A series of prize challenges where entrants submit algorithms for security-constrained optimal power flow and, in later challenges, unit commitment on synthetic and industrial grid models; solvers run under time limits on common hardware and are scored on the objective (cost or market surplus).",
+    "source_url": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/go-competition",
+    "source": "researched",
+    "checked": "2026-12-14"
+  },
   "art": {
     "text": "The Agent Red Teaming benchmark, built from high-impact attacks collected in a large public red-teaming competition against 22 frontier agents across 44 realistic deployment scenarios, measuring how readily prompt injection drives an agent into policy violations such as unauthorized data access.",
     "source_url": "https://arxiv.org/abs/2507.20526",
@@ -2485,6 +2491,12 @@
     "source": "researched",
     "checked": "2026-09-22"
   },
+  "critpt2hardsubsetaa": {
+    "text": "The hard subset of CritPt v2, Artificial Analysis' run of the revised CritPt dataset of unpublished research-level physics problems written by active physics researchers; models answer with a code-execution tool in an offline Linux sandbox and outputs are checked by the authors' grading server.",
+    "source_url": "https://artificialanalysis.ai/evaluations/critpt-v2?critpt-subset=hard",
+    "source": "researched",
+    "checked": "2026-12-14"
+  },
   "critptcorrected": {
     "source": "none",
     "checked": "2026-09-22"
@@ -2756,6 +2768,10 @@
     "source_url": "https://github.com/Snowflake-Labs/data-eng-bench",
     "source": "researched",
     "checked": "2026-11-10"
+  },
+  "datascienceinternal": {
+    "source": "none",
+    "checked": "2026-12-14"
   },
   "davis": {
     "text": "The Densely Annotated Video Segmentation dataset and challenge for video object segmentation, with per-pixel object masks across video sequences and a defined evaluation protocol.",
@@ -4513,6 +4529,12 @@
     "source": "researched",
     "checked": "2026-10-25"
   },
+  "harveylegalagentbenchmarkaa11": {
+    "text": "Artificial Analysis's implementation of Harvey's agentic Legal Agent Benchmark: models produce legal work products for 120 private tasks across 24 practice areas, each graded against a rubric of binary criteria with all-pass scoring.",
+    "source_url": "https://artificialanalysis.ai/articles/harvey-lab-aa",
+    "source": "researched",
+    "checked": "2026-12-14"
+  },
   "harveyslegalagentbenchmark": {
     "text": "Open-source agent tasks covering real legal work across 24 practice areas, each supplying agent instructions and documents; an execution harness runs the agent and a model judge scores it against expert-written rubrics under all-pass criteria.",
     "source_url": "https://github.com/harveyai/harvey-labs",
@@ -5452,6 +5474,10 @@
     "source_url": "https://arxiv.org/abs/2305.10403",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "juliusdeepfinance": {
+    "source": "none",
+    "checked": "2026-12-14"
   },
   "k600": {
     "text": "600 human action classes with at least 600 video clips each, gathered from YouTube using multiple queries per class including non-English ones, for trimmed-clip action classification.",
@@ -11367,6 +11393,12 @@
     "source": "researched",
     "checked": "2026-09-22"
   },
+  "valscodemigration11": {
+    "text": "Vals AI's Code Migration tasks a model with porting an existing program into another language (30 repositories across Python, Java, Kotlin, Rust, C++, plus a COBOL-to-Java split); v1.1 runs models on the Pi agent harness and scores the pass rate on revised hidden CLI behavior tests.",
+    "source_url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
+    "source": "researched",
+    "checked": "2026-12-14"
+  },
   "valsfinanceagent2": {
     "text": "927 expert-reviewed financial analyst tasks over SEC filings and related documents, across nine categories from retrieval to financial modelling, graded with severity-weighted partial credit and a stricter all-pass variant.",
     "source_url": "https://www.vals.ai/benchmarks/fabv2",
@@ -11378,6 +11410,12 @@
     "source_url": "https://www.vals.ai/",
     "source": "researched",
     "checked": "2026-09-22"
+  },
+  "valsindex23": {
+    "text": "Aggregate index of agentic model performance over eight finance, coding, legal and tax benchmarks (six private, two public), scored as a sector-weighted average where each sector's weight is its share of U.S. GDP; v2.3 uses Terminal-Bench 4.1 and Legal Research v2.",
+    "source_url": "https://huggingface.co/datasets/vals-ai/vals_index",
+    "source": "researched",
+    "checked": "2026-12-14"
   },
   "valstaxagentbench": {
     "text": "An agentic benchmark of 391 expert-written US corporate tax research questions (federal corporate income tax plus partnership, SALT, transfer pricing and employment tax), where agents use a shared set of research tools and answers are graded against practitioner-written rubrics.",

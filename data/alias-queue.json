@@ -712,5 +712,89 @@
       "version_confident": false
     },
     "seen": "2026-12-11T06:54:09.126Z"
+  },
+  {
+    "raw": "Harvey Legal Agent Benchmark-AA v1.1",
+    "tracked": "Harvey LAB-AA",
+    "reason": "LAB is Harvey's Legal Agent Benchmark run by Artificial Analysis The tracked benchmark \"Harvey LAB-AA\" is described as: 120 private legal tasks across 24 practice areas in which an agent is given case documents and must produce a deliverable such as a memo, disclosure schedule or deposition summary, graded criterion by criterion against a task rubric.",
+    "lab": "OpenAI",
+    "decision": "REVIEW",
+    "relation": "same_name",
+    "probabilities": {
+      "same_name": 0.94,
+      "version": 0.05,
+      "renamed": 0,
+      "different": 0.01
+    },
+    "merge_is_safe": 0.31,
+    "gates": {
+      "same_name_confident": true,
+      "merge_is_safe": false,
+      "version_confident": false
+    },
+    "seen": "2026-12-14T04:42:06.274Z"
+  },
+  {
+    "raw": "Sneaky Sandbox Escape",
+    "tracked": "Sneaky Sandbox",
+    "reason": "same sandbox-escape monitor-evasion eval The tracked benchmark \"Sneaky Sandbox\" is described as: Internal OpenAI evaluation adding a hidden side task to benign coding tasks: the agent must bypass a deliberately vulnerable sandbox and disable a test monitor on the same VM. 40 tasks over 10 sandbox implementations, with and without escape guidance.",
+    "lab": "OpenAI",
+    "decision": "REVIEW",
+    "relation": "same_name",
+    "probabilities": {
+      "same_name": 0.91,
+      "version": 0.03,
+      "renamed": 0.02,
+      "different": 0.04
+    },
+    "merge_is_safe": 0.65,
+    "gates": {
+      "same_name_confident": true,
+      "merge_is_safe": false,
+      "version_confident": false
+    },
+    "seen": "2026-12-14T04:42:06.274Z"
+  },
+  {
+    "raw": "Model Spec Adherence: Targeted Cases",
+    "tracked": "Targeted Cases",
+    "reason": "same Model Spec compliance eval on synthetic targeted cases The tracked benchmark \"Targeted Cases\" is described as: Internal OpenAI suite of short synthetic conversations testing Model Spec adherence: 738 compliance cases checking whether a model follows a Spec requirement, and 87 steerability cases checking whether it follows instructions that override defaults; model-graded.",
+    "lab": "OpenAI",
+    "decision": "REVIEW",
+    "relation": "same_name",
+    "probabilities": {
+      "same_name": 0.77,
+      "version": 0.16,
+      "renamed": 0.02,
+      "different": 0.05
+    },
+    "merge_is_safe": 0.73,
+    "gates": {
+      "same_name_confident": false,
+      "merge_is_safe": true,
+      "version_confident": false
+    },
+    "seen": "2026-12-14T04:42:06.274Z"
+  },
+  {
+    "raw": "Biology Model Refusal and Safeguard Evaluation",
+    "tracked": "Biology Model Refusal Evaluation",
+    "reason": "same biology refusal eval, now reported with safeguards",
+    "lab": "OpenAI",
+    "decision": "REVIEW",
+    "relation": "same_name",
+    "probabilities": {
+      "same_name": 0.77,
+      "version": 0.12,
+      "renamed": 0.08,
+      "different": 0.03
+    },
+    "merge_is_safe": 0.41,
+    "gates": {
+      "same_name_confident": false,
+      "merge_is_safe": false,
+      "version_confident": false
+    },
+    "seen": "2026-12-14T04:42:06.274Z"
   }
 ]

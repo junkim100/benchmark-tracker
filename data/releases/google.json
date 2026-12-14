@@ -5228,5 +5228,23 @@
       ],
       "source": "reported"
     }
+  },
+  {
+    "id": "google-canos-pst-canos-switch-2026-12-11",
+    "lab": "google",
+    "model": "CANOS-PST & CANOS-Switch",
+    "date": "2026-12-11",
+    "kind": "model_release",
+    "title": "Easing Power Grid Congestion with CANOS-PST & CANOS-Switch",
+    "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "benchmarks_raw": [
+      "ARPA-E Grid Optimization Competition"
+    ],
+    "modality": {
+      "classes": [
+        "other"
+      ],
+      "source": "reported"
+    }
   }
 ]
